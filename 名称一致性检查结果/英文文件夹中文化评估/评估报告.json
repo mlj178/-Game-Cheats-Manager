@@ -1,0 +1,6542 @@
+{
+  "source_files": {
+    "markdown": "D:\\codex_env\\修改器库-Game Cheats Manager\\修改器库代码+记录+资源\\下载进度详细记录.md",
+    "translations": "C:\\Users\\17242\\AppData\\Roaming\\GCM Settings\\db\\translations.json",
+    "indexes": [
+      "C:\\Users\\17242\\AppData\\Roaming\\GCM Settings\\db\\gcm_trainers.json",
+      "C:\\Users\\17242\\AppData\\Roaming\\GCM Settings\\db\\fling_main.json",
+      "C:\\Users\\17242\\AppData\\Roaming\\GCM Settings\\db\\fling_archive.json",
+      "C:\\Users\\17242\\AppData\\Roaming\\GCM Settings\\db\\xiaoxing.json",
+      "C:\\Users\\17242\\AppData\\Roaming\\GCM Settings\\db\\cheat_table.json"
+    ]
+  },
+  "counts": {
+    "markdown_records": 3652,
+    "markdown_unique_folders": 3610,
+    "fully_english_title_records": 589,
+    "fully_english_unique_folders": 584,
+    "mixed_chinese_latin_records": 194,
+    "mixed_chinese_latin_unique_folders": 194,
+    "exact_reliable_proposals_records": 0,
+    "safe_proposals_records": 0,
+    "safe_proposals_unique_targets": 0,
+    "collision_proposals_records": 0,
+    "rejected_records": 783,
+    "translation_conflict_keys": 3
+  },
+  "safe_proposals": [],
+  "collision_proposals": [],
+  "rejected": [
+    {
+      "序号": "0002",
+      "来源": "gcm",
+      "游戏英文名称": "Arrow A Row",
+      "当前文件夹名称": "[GCM]《Arrow A Row》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0017",
+      "来源": "gcm",
+      "游戏英文名称": "PvZ2 Gardendless",
+      "当前文件夹名称": "[GCM]《PvZ2 Gardendless》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0044",
+      "来源": "xiaoxing",
+      "游戏英文名称": "NBA 2K14",
+      "当前文件夹名称": "[小幸]《NBA 2K14》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "NBA 2K14"
+    },
+    {
+      "序号": "0051",
+      "来源": "xiaoxing",
+      "游戏英文名称": "Sword and Fairy 1&2 (SDL Remastered)",
+      "当前文件夹名称": "[小幸]《仙剑奇侠传1代和2代（SDL重制版）》修改器",
+      "可靠中文名": "仙剑奇侠传1代和2代（SDL重制版）",
+      "目标文件夹名称": "[小幸]《仙剑奇侠传1代和2代（SDL重制版）》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0073",
+      "来源": "xiaoxing",
+      "游戏英文名称": "Xuan-Yuan Sword: Mists Beyond the Mountains (SDL Remastered)",
+      "当前文件夹名称": "[小幸]《轩辕剑3：云和山的彼端（SDL重制版）》修改器",
+      "可靠中文名": "轩辕剑3：云和山的彼端（SDL重制版）",
+      "目标文件夹名称": "[小幸]《轩辕剑3：云和山的彼端（SDL重制版）》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0077",
+      "来源": "xiaoxing",
+      "游戏英文名称": "Xuan-Yuan Sword: The Scar of Sky (SDL Remastered)",
+      "当前文件夹名称": "[小幸]《轩辕剑3外传：天之痕（SDL重制版）》修改器",
+      "可靠中文名": "轩辕剑3外传：天之痕（SDL重制版）",
+      "目标文件夹名称": "[小幸]《轩辕剑3外传：天之痕（SDL重制版）》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0081",
+      "来源": "fling_main",
+      "游戏英文名称": "A Plague Tale: Innocence",
+      "当前文件夹名称": "[风灵]《A Plague Tale_ Innocence》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0082",
+      "来源": "fling_main",
+      "游戏英文名称": "AI Limit",
+      "当前文件夹名称": "[风灵]《AI Limit》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0083",
+      "来源": "fling_main",
+      "游戏英文名称": "ANVIL",
+      "当前文件夹名称": "[风灵]《ANVIL》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "ANVIL"
+    },
+    {
+      "序号": "0086",
+      "来源": "fling_main",
+      "游戏英文名称": "Ace Combat 7: Skies Unknown",
+      "当前文件夹名称": "[风灵]《Ace Combat 7_ Skies Unknown》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0099",
+      "来源": "fling_main",
+      "游戏英文名称": "Ancestors: The Humankind Odyssey",
+      "当前文件夹名称": "[风灵]《Ancestors_ The Humankind Odyssey》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0105",
+      "来源": "fling_main",
+      "游戏英文名称": "Ara: History Untold",
+      "当前文件夹名称": "[风灵]《Ara_ History Untold》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "Ara: History Untold"
+    },
+    {
+      "序号": "0117",
+      "来源": "fling_main",
+      "游戏英文名称": "Astroneer",
+      "当前文件夹名称": "[风灵]《Astroneer》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0121",
+      "来源": "fling_main",
+      "游戏英文名称": "Atelier Ryza 2: Lost Legends & the Secret Fairy DX",
+      "当前文件夹名称": "[风灵]《莱莎的炼金工房2 ~失落传说与秘密妖精~ DX》修改器",
+      "可靠中文名": "莱莎的炼金工房2 ~失落传说与秘密妖精~ DX",
+      "目标文件夹名称": "[风灵]《莱莎的炼金工房2 ~失落传说与秘密妖精~ DX》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 2,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0123",
+      "来源": "fling_main",
+      "游戏英文名称": "Atelier Ryza 3: Alchemist of the End & the Secret Key DX",
+      "当前文件夹名称": "[风灵]《莱莎的炼金工房3 ~终结之炼金术士与秘密钥匙~ DX》修改器",
+      "可靠中文名": "莱莎的炼金工房3 ~终结之炼金术士与秘密钥匙~ DX",
+      "目标文件夹名称": "[风灵]《莱莎的炼金工房3 ~终结之炼金术士与秘密钥匙~ DX》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0125",
+      "来源": "fling_main",
+      "游戏英文名称": "Atelier Ryza: Ever Darkness & the Secret Hideout DX",
+      "当前文件夹名称": "[风灵]《莱莎的炼金工房 ~常暗女王与秘密藏身处~ DX》修改器",
+      "可靠中文名": "莱莎的炼金工房 ~常暗女王与秘密藏身处~ DX",
+      "目标文件夹名称": "[风灵]《莱莎的炼金工房 ~常暗女王与秘密藏身处~ DX》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 2,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0131",
+      "来源": "fling_main",
+      "游戏英文名称": "Azur Lane: Crosswave",
+      "当前文件夹名称": "[风灵]《Azur Lane_ Crosswave》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0156",
+      "来源": "fling_main",
+      "游戏英文名称": "Call Of Duty: Modern Warfare 2 Remastered",
+      "当前文件夹名称": "[风灵]《Call Of Duty_ Modern Warfare 2 Remastered》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0170",
+      "来源": "fling_main",
+      "游戏英文名称": "Contra: Rogue Corps",
+      "当前文件夹名称": "[风灵]《Contra_ Rogue Corps》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0190",
+      "来源": "fling_main",
+      "游戏英文名称": "DOOM Eternal",
+      "当前文件夹名称": "[风灵]《DOOM Eternal》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0192",
+      "来源": "fling_main",
+      "游戏英文名称": "DRAGON QUEST XI S: Echoes of an Elusive Age Definitive Edition",
+      "当前文件夹名称": "[风灵]《DRAGON QUEST XI S_ Echoes of an Elusive Age Definitive Edition》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0201",
+      "来源": "fling_main",
+      "游戏英文名称": "Dave The Diver",
+      "当前文件夹名称": "[风灵]《Dave The Diver》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0222",
+      "来源": "fling_main",
+      "游戏英文名称": "Devil Slayer - Raksasi",
+      "当前文件夹名称": "[风灵]《斩妖Raksasi》修改器",
+      "可靠中文名": "斩妖Raksasi",
+      "目标文件夹名称": "[风灵]《斩妖Raksasi》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0237",
+      "来源": "fling_main",
+      "游戏英文名称": "Dolls Nest",
+      "当前文件夹名称": "[风灵]《Dolls Nest》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "Dolls Nest"
+    },
+    {
+      "序号": "0239",
+      "来源": "fling_main",
+      "游戏英文名称": "Door Kickers: Action Squad",
+      "当前文件夹名称": "[风灵]《Door Kickers_ Action Squad》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0240",
+      "来源": "fling_main",
+      "游戏英文名称": "Doraemon Story Of Seasons",
+      "当前文件夹名称": "[风灵]《Doraemon Story Of Seasons》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0242",
+      "来源": "fling_main",
+      "游戏英文名称": "Dragon Ball FighterZ",
+      "当前文件夹名称": "[风灵]《Dragon Ball FighterZ》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0243",
+      "来源": "fling_main",
+      "游戏英文名称": "Dragon Ball Xenoverse 2",
+      "当前文件夹名称": "[风灵]《Dragon Ball Xenoverse 2》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0244",
+      "来源": "fling_main",
+      "游戏英文名称": "Dragon Ball Z: Kakarot",
+      "当前文件夹名称": "[风灵]《Dragon Ball Z_ Kakarot》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0245",
+      "来源": "fling_main",
+      "游戏英文名称": "Dragon Ball: Sparking! ZERO",
+      "当前文件夹名称": "[风灵]《Dragon Ball_ Sparking! ZERO》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0247",
+      "来源": "fling_main",
+      "游戏英文名称": "Dragon Quest III HD-2D Remake",
+      "当前文件夹名称": "[风灵]《Dragon Quest III HD-2D Remake》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0248",
+      "来源": "fling_main",
+      "游戏英文名称": "Dragon Quest VII Reimagined",
+      "当前文件夹名称": "[风灵]《Dragon Quest VII Reimagined》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0258",
+      "来源": "fling_main",
+      "游戏英文名称": "Dying Light: Enhanced Edition",
+      "当前文件夹名称": "[风灵]《Dying Light_ Enhanced Edition》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0262",
+      "来源": "fling_main",
+      "游戏英文名称": "Dynasty Warriors: Origins",
+      "当前文件夹名称": "[风灵]《Dynasty Warriors_ Origins》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0282",
+      "来源": "fling_main",
+      "游戏英文名称": "Everspace",
+      "当前文件夹名称": "[风灵]《Everspace》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0286",
+      "来源": "fling_main",
+      "游戏英文名称": "F1 24",
+      "当前文件夹名称": "[风灵]《F1 24》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "F1 24"
+    },
+    {
+      "序号": "0287",
+      "来源": "fling_main",
+      "游戏英文名称": "F1 Manager 2023",
+      "当前文件夹名称": "[风灵]《F1车队经理2023》修改器",
+      "可靠中文名": "F1车队经理2023",
+      "目标文件夹名称": "[风灵]《F1车队经理2023》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0288",
+      "来源": "fling_main",
+      "游戏英文名称": "F1 Manager 2024",
+      "当前文件夹名称": "[风灵]《F1车队经理2024》修改器",
+      "可靠中文名": "F1车队经理2024",
+      "目标文件夹名称": "[风灵]《F1车队经理2024》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0291",
+      "来源": "fling_main",
+      "游戏英文名称": "Fairy Tail",
+      "当前文件夹名称": "[风灵]《Fairy Tail》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0299",
+      "来源": "fling_main",
+      "游戏英文名称": "Fate/Samurai Remnant",
+      "当前文件夹名称": "[风灵]《Fate_Samurai Remnant》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "Fate/Samurai Remnant"
+    },
+    {
+      "序号": "0306",
+      "来源": "fling_main",
+      "游戏英文名称": "Final Fantasy VII Rebirth",
+      "当前文件夹名称": "[风灵]《Final Fantasy VII Rebirth》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0329",
+      "来源": "fling_main",
+      "游戏英文名称": "God Eater 3",
+      "当前文件夹名称": "[风灵]《God Eater 3》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0335",
+      "来源": "fling_main",
+      "游戏英文名称": "Granblue Fantasy Versus: Rising",
+      "当前文件夹名称": "[风灵]《碧蓝幻想Versus：Rising》修改器",
+      "可靠中文名": "碧蓝幻想Versus：Rising",
+      "目标文件夹名称": "[风灵]《碧蓝幻想Versus：Rising》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0336",
+      "来源": "fling_main",
+      "游戏英文名称": "Granblue Fantasy: Relink",
+      "当前文件夹名称": "[风灵]《碧蓝幻想：RELINK》修改器",
+      "可靠中文名": "碧蓝幻想：RELINK",
+      "目标文件夹名称": "[风灵]《碧蓝幻想：RELINK》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 3,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0337",
+      "来源": "fling_main",
+      "游戏英文名称": "Granblue Fantasy: Versus",
+      "当前文件夹名称": "[风灵]《碧蓝幻想Versus》修改器",
+      "可靠中文名": "碧蓝幻想Versus",
+      "目标文件夹名称": "[风灵]《碧蓝幻想Versus》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0352",
+      "来源": "fling_main",
+      "游戏英文名称": "HITMAN 2",
+      "当前文件夹名称": "[风灵]《HITMAN 2》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0358",
+      "来源": "fling_main",
+      "游戏英文名称": "Half-Life: Alyx",
+      "当前文件夹名称": "[风灵]《Half-Life_ Alyx》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0368",
+      "来源": "fling_main",
+      "游戏英文名称": "Haydee 2",
+      "当前文件夹名称": "[风灵]《Haydee 2》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "Haydee 2"
+    },
+    {
+      "序号": "0388",
+      "来源": "fling_main",
+      "游戏英文名称": "Inazuma Eleven: Victory Road",
+      "当前文件夹名称": "[风灵]《Inazuma Eleven_ Victory Road》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0395",
+      "来源": "fling_main",
+      "游戏英文名称": "Iratus: Lord of the Dead",
+      "当前文件夹名称": "[风灵]《Iratus_ Lord of the Dead》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0398",
+      "来源": "fling_main",
+      "游戏英文名称": "JUMP FORCE",
+      "当前文件夹名称": "[风灵]《JUMP FORCE》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0400",
+      "来源": "fling_main",
+      "游戏英文名称": "Jianghu Chronicles",
+      "当前文件夹名称": "[风灵]《Jianghu Chronicles》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0401",
+      "来源": "fling_main",
+      "游戏英文名称": "JoJo's Bizarre Adventure: All-Star Battle R",
+      "当前文件夹名称": "[风灵]《JOJO的奇妙冒险 群星之战 重制版》修改器",
+      "可靠中文名": "JOJO的奇妙冒险 群星之战 重制版",
+      "目标文件夹名称": "[风灵]《JOJO的奇妙冒险 群星之战 重制版》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0403",
+      "来源": "fling_main",
+      "游戏英文名称": "Jurassic World Evolution",
+      "当前文件夹名称": "[风灵]《Jurassic World Evolution》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0414",
+      "来源": "fling_main",
+      "游戏英文名称": "Kingdom Hearts Dream Drop Distance HD",
+      "当前文件夹名称": "[风灵]《王国之心3D：梦中陨落》修改器",
+      "可靠中文名": "王国之心3D：梦中陨落",
+      "目标文件夹名称": "[风灵]《王国之心3D：梦中陨落》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0415",
+      "来源": "fling_main",
+      "游戏英文名称": "Kingdom Hearts Final Mix",
+      "当前文件夹名称": "[风灵]《王国之心 Final Mix》修改器",
+      "可靠中文名": "王国之心 Final Mix",
+      "目标文件夹名称": "[风灵]《王国之心 Final Mix》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0416",
+      "来源": "fling_main",
+      "游戏英文名称": "Kingdom Hearts II Final Mix",
+      "当前文件夹名称": "[风灵]《王国之心2 Final Mix》修改器",
+      "可靠中文名": "王国之心2 Final Mix",
+      "目标文件夹名称": "[风灵]《王国之心2 Final Mix》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0427",
+      "来源": "fling_main",
+      "游戏英文名称": "Library Of Ruina",
+      "当前文件夹名称": "[风灵]《Library Of Ruina》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0460",
+      "来源": "fling_main",
+      "游戏英文名称": "Mega Man Battle Network Legacy Collection Vol. 1",
+      "当前文件夹名称": "[风灵]《洛克人EXE合集1》修改器",
+      "可靠中文名": "洛克人EXE合集1",
+      "目标文件夹名称": "[风灵]《洛克人EXE合集1》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0461",
+      "来源": "fling_main",
+      "游戏英文名称": "Mega Man Battle Network Legacy Collection Vol. 2",
+      "当前文件夹名称": "[风灵]《洛克人EXE合集2》修改器",
+      "可靠中文名": "洛克人EXE合集2",
+      "目标文件夹名称": "[风灵]《洛克人EXE合集2》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0462",
+      "来源": "fling_main",
+      "游戏英文名称": "Mega Man Star Force Legacy Collection",
+      "当前文件夹名称": "[风灵]《流星ROCKMAN 完美合集》修改器",
+      "可靠中文名": "流星ROCKMAN 完美合集",
+      "目标文件夹名称": "[风灵]《流星ROCKMAN 完美合集》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0463",
+      "来源": "fling_main",
+      "游戏英文名称": "Mega Man X Legacy Collection",
+      "当前文件夹名称": "[风灵]《洛克人X：遗产合集》修改器",
+      "可靠中文名": "洛克人X：遗产合集",
+      "目标文件夹名称": "[风灵]《洛克人X：遗产合集》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 2,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0464",
+      "来源": "fling_main",
+      "游戏英文名称": "Mega Man X Legacy Collection 2",
+      "当前文件夹名称": "[风灵]《洛克人X：遗产合集2》修改器",
+      "可靠中文名": "洛克人X：遗产合集2",
+      "目标文件夹名称": "[风灵]《洛克人X：遗产合集2》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 2,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0468",
+      "来源": "fling_main",
+      "游戏英文名称": "Metaphor: ReFantazio",
+      "当前文件夹名称": "[风灵]《暗喻幻想：ReFantazio》修改器",
+      "可靠中文名": "暗喻幻想：ReFantazio",
+      "目标文件夹名称": "[风灵]《暗喻幻想：ReFantazio》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0473",
+      "来源": "fling_main",
+      "游戏英文名称": "Mobile Suit Gundam Seed Battle Destiny Remastered",
+      "当前文件夹名称": "[风灵]《Mobile Suit Gundam Seed Battle Destiny Remastered》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0474",
+      "来源": "fling_main",
+      "游戏英文名称": "Monkey King: Hero is Back",
+      "当前文件夹名称": "[风灵]《Monkey King_ Hero is Back》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0490",
+      "来源": "fling_main",
+      "游戏英文名称": "NBA 2K20",
+      "当前文件夹名称": "[风灵]《NBA 2K20》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "NBA 2K20"
+    },
+    {
+      "序号": "0491",
+      "来源": "fling_main",
+      "游戏英文名称": "NBA 2K21",
+      "当前文件夹名称": "[风灵]《NBA 2K21》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "NBA 2K21"
+    },
+    {
+      "序号": "0492",
+      "来源": "fling_main",
+      "游戏英文名称": "NBA 2K22",
+      "当前文件夹名称": "[风灵]《NBA 2K22》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "NBA 2K22"
+    },
+    {
+      "序号": "0493",
+      "来源": "fling_main",
+      "游戏英文名称": "NBA 2K23",
+      "当前文件夹名称": "[风灵]《NBA 2K23》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "NBA 2K23"
+    },
+    {
+      "序号": "0494",
+      "来源": "fling_main",
+      "游戏英文名称": "NOBUNAGA'S AMBITION: Awakening",
+      "当前文件夹名称": "[风灵]《NOBUNAGA'S AMBITION_ Awakening》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0495",
+      "来源": "fling_main",
+      "游戏英文名称": "Narcos: Rise of the Cartels",
+      "当前文件夹名称": "[风灵]《Narcos_ Rise of the Cartels》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0502",
+      "来源": "fling_main",
+      "游戏英文名称": "Ni no Kuni: Wrath of the White Witch Remastered",
+      "当前文件夹名称": "[风灵]《Ni no Kuni_ Wrath of the White Witch Remastered》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0504",
+      "来源": "fling_main",
+      "游戏英文名称": "NieR: Automata",
+      "当前文件夹名称": "[风灵]《NieR_ Automata》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0506",
+      "来源": "fling_main",
+      "游戏英文名称": "Ninja Gaiden 2 Black",
+      "当前文件夹名称": "[风灵]《Ninja Gaiden 2 Black》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0508",
+      "来源": "fling_main",
+      "游戏英文名称": "Ninja Gaiden: Master Collection (Ninja Gaiden 3: Razor's Edge)",
+      "当前文件夹名称": "[风灵]《Ninja Gaiden_ Master Collection (Ninja Gaiden 3_ Razor's Edge)》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0511",
+      "来源": "fling_main",
+      "游戏英文名称": "Nioh 2 The Complete Edition",
+      "当前文件夹名称": "[风灵]《Nioh 2 The Complete Edition》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0513",
+      "来源": "fling_main",
+      "游戏英文名称": "Nioh: Complete Edition",
+      "当前文件夹名称": "[风灵]《Nioh_ Complete Edition》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0516",
+      "来源": "fling_main",
+      "游戏英文名称": "Nobody - The Turnaround",
+      "当前文件夹名称": "[风灵]《Nobody - The Turnaround》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0522",
+      "来源": "fling_main",
+      "游戏英文名称": "Octopath Traveler 0",
+      "当前文件夹名称": "[风灵]《Octopath Traveler 0》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0526",
+      "来源": "fling_main",
+      "游戏英文名称": "One Piece: Pirate Warriors 4",
+      "当前文件夹名称": "[风灵]《One Piece_ Pirate Warriors 4》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0527",
+      "来源": "fling_main",
+      "游戏英文名称": "One Punch Man: A Hero Nobody Knows",
+      "当前文件夹名称": "[风灵]《One Punch Man_ A Hero Nobody Knows》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0532",
+      "来源": "fling_main",
+      "游戏英文名称": "Outriders",
+      "当前文件夹名称": "[风灵]《Outriders》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "Outriders"
+    },
+    {
+      "序号": "0540",
+      "来源": "fling_main",
+      "游戏英文名称": "Pass the Fear",
+      "当前文件夹名称": "[风灵]《Pass the Fear》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0545",
+      "来源": "fling_main",
+      "游戏英文名称": "Persona 3 Portable",
+      "当前文件夹名称": "[风灵]《女神异闻录3P》修改器",
+      "可靠中文名": "女神异闻录3P",
+      "目标文件夹名称": "[风灵]《女神异闻录3P》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0546",
+      "来源": "fling_main",
+      "游戏英文名称": "Persona 3 Reload",
+      "当前文件夹名称": "[风灵]《女神异闻录3：Reload》修改器",
+      "可靠中文名": "女神异闻录3：Reload",
+      "目标文件夹名称": "[风灵]《女神异闻录3：Reload》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 2,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0571",
+      "来源": "fling_main",
+      "游戏英文名称": "Resident Evil 3",
+      "当前文件夹名称": "[风灵]《Resident Evil 3》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0581",
+      "来源": "fling_main",
+      "游戏英文名称": "Romance of the Three Kingdoms 8 Remake",
+      "当前文件夹名称": "[风灵]《Romance of the Three Kingdoms 8 Remake》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0582",
+      "来源": "fling_main",
+      "游戏英文名称": "Romance of the Three Kingdoms XIV",
+      "当前文件夹名称": "[风灵]《Romance of the Three Kingdoms XIV》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0592",
+      "来源": "fling_main",
+      "游戏英文名称": "SD Gundam Battle Alliance",
+      "当前文件夹名称": "[风灵]《SD高达：激斗同盟》修改器",
+      "可靠中文名": "SD高达：激斗同盟",
+      "目标文件夹名称": "[风灵]《SD高达：激斗同盟》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0593",
+      "来源": "fling_main",
+      "游戏英文名称": "SD Gundam G Generation Cross Rays",
+      "当前文件夹名称": "[风灵]《SD高达G世纪：火线纵横》修改器",
+      "可靠中文名": "SD高达G世纪：火线纵横",
+      "目标文件夹名称": "[风灵]《SD高达G世纪：火线纵横》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0600",
+      "来源": "fling_main",
+      "游戏英文名称": "Samurai Warriors 4 DX",
+      "当前文件夹名称": "[风灵]《战国无双4 DX》修改器",
+      "可靠中文名": "战国无双4 DX",
+      "目标文件夹名称": "[风灵]《战国无双4 DX》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 2,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0613",
+      "来源": "fling_main",
+      "游戏英文名称": "Shin Megami Tensei III Nocturne HD Remaster",
+      "当前文件夹名称": "[风灵]《真女神转生3：HD重置版》修改器",
+      "可靠中文名": "真女神转生3：HD重置版",
+      "目标文件夹名称": "[风灵]《真女神转生3：HD重置版》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0615",
+      "来源": "fling_main",
+      "游戏英文名称": "Sid Meier's Civilization VI",
+      "当前文件夹名称": "[风灵]《Sid Meier's Civilization VI》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0619",
+      "来源": "fling_main",
+      "游戏英文名称": "Silent Hill f",
+      "当前文件夹名称": "[风灵]《Silent Hill f》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0633",
+      "来源": "fling_main",
+      "游戏英文名称": "Soulcalibur VI",
+      "当前文件夹名称": "[风灵]《Soulcalibur VI》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0637",
+      "来源": "fling_main",
+      "游戏英文名称": "SpellForce 3: Soul Harvest",
+      "当前文件夹名称": "[风灵]《SpellForce 3_ Soul Harvest》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0642",
+      "来源": "fling_main",
+      "游戏英文名称": "Star Ocean: The Second Story R",
+      "当前文件夹名称": "[风灵]《星之海洋2：第二个故事R》修改器",
+      "可靠中文名": "星之海洋2：第二个故事R",
+      "目标文件夹名称": "[风灵]《星之海洋2：第二个故事R》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0652",
+      "来源": "fling_main",
+      "游戏英文名称": "Stoneshard",
+      "当前文件夹名称": "[风灵]《Stoneshard》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0653",
+      "来源": "fling_main",
+      "游戏英文名称": "Story of Seasons: A Wonderful Life",
+      "当前文件夹名称": "[风灵]《牧场物语 Welcome！美丽人生》修改器",
+      "可靠中文名": "牧场物语 Welcome！美丽人生",
+      "目标文件夹名称": "[风灵]《牧场物语 Welcome！美丽人生》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0655",
+      "来源": "fling_main",
+      "游戏英文名称": "Story of Seasons: Grand Bazaar",
+      "当前文件夹名称": "[风灵]《Story of Seasons_ Grand Bazaar》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0659",
+      "来源": "fling_main",
+      "游戏英文名称": "Street Fighter V: Champion Edition",
+      "当前文件夹名称": "[风灵]《Street Fighter V_ Champion Edition》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0668",
+      "来源": "fling_main",
+      "游戏英文名称": "Subverse",
+      "当前文件夹名称": "[风灵]《Subverse》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0672",
+      "来源": "fling_main",
+      "游戏英文名称": "Super Monkey Ball: Banana Blitz HD",
+      "当前文件夹名称": "[风灵]《Super Monkey Ball_ Banana Blitz HD》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0674",
+      "来源": "fling_main",
+      "游戏英文名称": "Super Robot Wars V",
+      "当前文件夹名称": "[风灵]《超级机器人大战V》修改器",
+      "可靠中文名": "超级机器人大战V",
+      "目标文件夹名称": "[风灵]《超级机器人大战V》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0675",
+      "来源": "fling_main",
+      "游戏英文名称": "Super Robot Wars X",
+      "当前文件夹名称": "[风灵]《超级机器人大战X》修改器",
+      "可靠中文名": "超级机器人大战X",
+      "目标文件夹名称": "[风灵]《超级机器人大战X》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0676",
+      "来源": "fling_main",
+      "游戏英文名称": "Super Robot Wars Y",
+      "当前文件夹名称": "[风灵]《超级机器人大战Y》修改器",
+      "可靠中文名": "超级机器人大战Y",
+      "目标文件夹名称": "[风灵]《超级机器人大战Y》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0682",
+      "来源": "fling_main",
+      "游戏英文名称": "TEVI",
+      "当前文件夹名称": "[风灵]《TEVI》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "TEVI"
+    },
+    {
+      "序号": "0685",
+      "来源": "fling_main",
+      "游戏英文名称": "Taiko Risshiden V DX",
+      "当前文件夹名称": "[风灵]《太阁立志传V DX》修改器",
+      "可靠中文名": "太阁立志传V DX",
+      "目标文件夹名称": "[风灵]《太阁立志传V DX》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0690",
+      "来源": "fling_main",
+      "游戏英文名称": "Tales of Graces f Remastered",
+      "当前文件夹名称": "[风灵]《美德传奇fRemastered》修改器",
+      "可靠中文名": "美德传奇fRemastered",
+      "目标文件夹名称": "[风灵]《美德传奇fRemastered》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 3,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0694",
+      "来源": "fling_main",
+      "游戏英文名称": "Terminator: Resistance",
+      "当前文件夹名称": "[风灵]《Terminator_ Resistance》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0712",
+      "来源": "fling_main",
+      "游戏英文名称": "The Legend of Heroes: Trails of Cold Steel III",
+      "当前文件夹名称": "[风灵]《The Legend of Heroes_ Trails of Cold Steel III》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0727",
+      "来源": "fling_main",
+      "游戏英文名称": "The Witcher 3: Wild Hunt",
+      "当前文件夹名称": "[风灵]《The Witcher 3_ Wild Hunt》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0736",
+      "来源": "fling_main",
+      "游戏英文名称": "Tokyo Ghoul: re Call to Exist",
+      "当前文件夹名称": "[风灵]《Tokyo Ghoul_ re Call to Exist》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0743",
+      "来源": "fling_main",
+      "游戏英文名称": "Total War: Warhammer II",
+      "当前文件夹名称": "[风灵]《Total War_ Warhammer II》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0747",
+      "来源": "fling_main",
+      "游戏英文名称": "Trails in the Sky 1st Chapter",
+      "当前文件夹名称": "[风灵]《空之轨迹 the 1st》修改器",
+      "可靠中文名": "空之轨迹 the 1st",
+      "目标文件夹名称": "[风灵]《空之轨迹 the 1st》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0749",
+      "来源": "fling_main",
+      "游戏英文名称": "Trials of Mana",
+      "当前文件夹名称": "[风灵]《Trials of Mana》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0751",
+      "来源": "fling_main",
+      "游戏英文名称": "Trine 4: The Nightmare Prince",
+      "当前文件夹名称": "[风灵]《Trine 4_ The Nightmare Prince》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0758",
+      "来源": "fling_main",
+      "游戏英文名称": "Uncharted Waters IV HD Version",
+      "当前文件夹名称": "[风灵]《大航海时代4：威力加强HD版》修改器",
+      "可靠中文名": "大航海时代4：威力加强HD版",
+      "目标文件夹名称": "[风灵]《大航海时代4：威力加强HD版》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 2,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0762",
+      "来源": "fling_main",
+      "游戏英文名称": "Vampire's Fall: Origins",
+      "当前文件夹名称": "[风灵]《Vampire's Fall_ Origins》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0767",
+      "来源": "fling_main",
+      "游戏英文名称": "WWE 2K20",
+      "当前文件夹名称": "[风灵]《WWE 2K20》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "WWE 2K20"
+    },
+    {
+      "序号": "0771",
+      "来源": "fling_main",
+      "游戏英文名称": "Warhammer 40,000: Chaos Gate - Daemonhunters",
+      "当前文件夹名称": "[风灵]《战锤40K：混沌之门 - 恶魔猎人》修改器",
+      "可靠中文名": "战锤40K：混沌之门 - 恶魔猎人",
+      "目标文件夹名称": "[风灵]《战锤40K：混沌之门 - 恶魔猎人》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0772",
+      "来源": "fling_main",
+      "游戏英文名称": "Warhammer 40,000: Dawn of War - Definitive Edition",
+      "当前文件夹名称": "[风灵]《战锤40K：战争黎明终极版》修改器",
+      "可靠中文名": "战锤40K：战争黎明终极版",
+      "目标文件夹名称": "[风灵]《战锤40K：战争黎明终极版》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0773",
+      "来源": "fling_main",
+      "游戏英文名称": "Warhammer 40,000: Rogue Trader",
+      "当前文件夹名称": "[风灵]《战锤40K：行商浪人》修改器",
+      "可靠中文名": "战锤40K：行商浪人",
+      "目标文件夹名称": "[风灵]《战锤40K：行商浪人》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0774",
+      "来源": "fling_main",
+      "游戏英文名称": "Warhammer 40,000: Space Marine 2",
+      "当前文件夹名称": "[风灵]《战锤40K：星际战士2》修改器",
+      "可靠中文名": "战锤40K：星际战士2",
+      "目标文件夹名称": "[风灵]《战锤40K：星际战士2》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0775",
+      "来源": "fling_main",
+      "游戏英文名称": "Warhammer: Chaosbane",
+      "当前文件夹名称": "[风灵]《Warhammer_ Chaosbane》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0778",
+      "来源": "fling_main",
+      "游戏英文名称": "Warriors: Abyss",
+      "当前文件夹名称": "[风灵]《Warriors_ Abyss》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0787",
+      "来源": "fling_main",
+      "游戏英文名称": "WitchSpring R",
+      "当前文件夹名称": "[风灵]《魔女之泉R》修改器",
+      "可靠中文名": "魔女之泉R",
+      "目标文件夹名称": "[风灵]《魔女之泉R》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 2,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0791",
+      "来源": "fling_main",
+      "游戏英文名称": "World War Z/World War Z: Aftermath",
+      "当前文件夹名称": "[风灵]《World War Z_World War Z_ Aftermath》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0794",
+      "来源": "fling_main",
+      "游戏英文名称": "Wuchang: Fallen Feathers",
+      "当前文件夹名称": "[风灵]《Wuchang_ Fallen Feathers》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0804",
+      "来源": "fling_main",
+      "游戏英文名称": "Yakuza Kiwami 3 & Dark Ties",
+      "当前文件夹名称": "[风灵]《如龙 极３ _ 如龙３外传 Dark Ties》修改器",
+      "可靠中文名": "如龙 极３ / 如龙３外传 Dark Ties",
+      "目标文件夹名称": "[风灵]《如龙 极３ _ 如龙３外传 Dark Ties》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0809",
+      "来源": "fling_main",
+      "游戏英文名称": "Ys VIII: Lacrimosa of Dana",
+      "当前文件夹名称": "[风灵]《Ys VIII_ Lacrimosa of Dana》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0811",
+      "来源": "fling_main",
+      "游戏英文名称": "Ys X: Proud Nordics",
+      "当前文件夹名称": "[风灵]《伊苏X -诺曼荣光-》修改器",
+      "可靠中文名": "伊苏X -诺曼荣光-",
+      "目标文件夹名称": "[风灵]《伊苏X -诺曼荣光-》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0812",
+      "来源": "fling_main",
+      "游戏英文名称": "Ys: Memories of Celceta",
+      "当前文件夹名称": "[风灵]《Ys_ Memories of Celceta》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0817",
+      "来源": "fling_main",
+      "游戏英文名称": "inZOI",
+      "当前文件夹名称": "[风灵]《inZOI》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "inZOI"
+    },
+    {
+      "序号": "0819",
+      "来源": "fling_archive",
+      "游戏英文名称": "ARK Survival Evolved",
+      "当前文件夹名称": "[风灵]《ARK Survival Evolved》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0820",
+      "来源": "fling_archive",
+      "游戏英文名称": "Accel World VS. Sword Art Online",
+      "当前文件夹名称": "[风灵]《Accel World VS. Sword Art Online》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0821",
+      "来源": "fling_archive",
+      "游戏英文名称": "Ace Combat 7 Skies Unknown",
+      "当前文件夹名称": "[风灵]《Ace Combat 7 Skies Unknown》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0823",
+      "来源": "fling_archive",
+      "游戏英文名称": "Act of Aggression",
+      "当前文件夹名称": "[风灵]《Act of Aggression》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0824",
+      "来源": "fling_archive",
+      "游戏英文名称": "Aegis of Earth Protonovus Assault",
+      "当前文件夹名称": "[风灵]《Aegis of Earth Protonovus Assault》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0829",
+      "来源": "fling_archive",
+      "游戏英文名称": "Anno 2205",
+      "当前文件夹名称": "[风灵]《Anno 2205》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0830",
+      "来源": "fling_archive",
+      "游戏英文名称": "Arslan The Warriors of Legend",
+      "当前文件夹名称": "[风灵]《亚尔斯兰战记X无双》修改器",
+      "可靠中文名": "亚尔斯兰战记X无双",
+      "目标文件夹名称": "[风灵]《亚尔斯兰战记X无双》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0832",
+      "来源": "fling_archive",
+      "游戏英文名称": "Assassin's Creed 3",
+      "当前文件夹名称": "[风灵]《Assassin's Creed 3》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0834",
+      "来源": "fling_archive",
+      "游戏英文名称": "Assassins Creed Chronicles China",
+      "当前文件夹名称": "[风灵]《Assassins Creed Chronicles China》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0835",
+      "来源": "fling_archive",
+      "游戏英文名称": "Assassins Creed Chronicles India",
+      "当前文件夹名称": "[风灵]《Assassins Creed Chronicles India》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0836",
+      "来源": "fling_archive",
+      "游戏英文名称": "Assassins Creed Chronicles Russia",
+      "当前文件夹名称": "[风灵]《Assassins Creed Chronicles Russia》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0837",
+      "来源": "fling_archive",
+      "游戏英文名称": "Assassins Creed III Remastered",
+      "当前文件夹名称": "[风灵]《Assassins Creed III Remastered》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0838",
+      "来源": "fling_archive",
+      "游戏英文名称": "Assassins Creed Libertation Remastered",
+      "当前文件夹名称": "[风灵]《Assassins Creed Libertation Remastered》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0839",
+      "来源": "fling_archive",
+      "游戏英文名称": "Assassins Creed Odyssey",
+      "当前文件夹名称": "[风灵]《Assassins Creed Odyssey》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0840",
+      "来源": "fling_archive",
+      "游戏英文名称": "Assassins Creed Origins",
+      "当前文件夹名称": "[风灵]《Assassins Creed Origins》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0841",
+      "来源": "fling_archive",
+      "游戏英文名称": "Assassins Creed Rogue",
+      "当前文件夹名称": "[风灵]《Assassins Creed Rogue》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0842",
+      "来源": "fling_archive",
+      "游戏英文名称": "Assassins Creed Syndicate",
+      "当前文件夹名称": "[风灵]《Assassins Creed Syndicate》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0843",
+      "来源": "fling_archive",
+      "游戏英文名称": "Atelier Firis The Alchemist of the Mysterious Journey",
+      "当前文件夹名称": "[风灵]《Atelier Firis The Alchemist of the Mysterious Journey》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0845",
+      "来源": "fling_archive",
+      "游戏英文名称": "Atelier Sophie The Alchemist of the Mysterious Book",
+      "当前文件夹名称": "[风灵]《Atelier Sophie The Alchemist of the Mysterious Book》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0850",
+      "来源": "fling_archive",
+      "游戏英文名称": "BLADESTORM Nightmare",
+      "当前文件夹名称": "[风灵]《BLADESTORM Nightmare》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0851",
+      "来源": "fling_archive",
+      "游戏英文名称": "Batman Arkham Knight",
+      "当前文件夹名称": "[风灵]《Batman Arkham Knight》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0853",
+      "来源": "fling_archive",
+      "游戏英文名称": "Battle Chasers Nightwar",
+      "当前文件夹名称": "[风灵]《Battle Chasers Nightwar》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0857",
+      "来源": "fling_archive",
+      "游戏英文名称": "Battlefleet Gothic Armada 2",
+      "当前文件夹名称": "[风灵]《Battlefleet Gothic Armada 2》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0858",
+      "来源": "fling_archive",
+      "游戏英文名称": "Bayonetta",
+      "当前文件夹名称": "[风灵]《Bayonetta》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0862",
+      "来源": "fling_archive",
+      "游戏英文名称": "BioShock 2 Remastered",
+      "当前文件夹名称": "[风灵]《BioShock 2 Remastered》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0864",
+      "来源": "fling_archive",
+      "游戏英文名称": "Bioshock Infinite",
+      "当前文件夹名称": "[风灵]《Bioshock Infinite》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0865",
+      "来源": "fling_archive",
+      "游戏英文名称": "Black Clover Quartet Knights",
+      "当前文件夹名称": "[风灵]《Black Clover Quartet Knights》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0867",
+      "来源": "fling_archive",
+      "游戏英文名称": "Blade Arcus from Shining Battle Arena",
+      "当前文件夹名称": "[风灵]《Blade Arcus from Shining Battle Arena》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0870",
+      "来源": "fling_archive",
+      "游戏英文名称": "Blue Reflection",
+      "当前文件夹名称": "[风灵]《Blue Reflection》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0873",
+      "来源": "fling_archive",
+      "游戏英文名称": "Bully: Scholarship Edition",
+      "当前文件夹名称": "[风灵]《Bully_ Scholarship Edition》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0877",
+      "来源": "fling_archive",
+      "游戏英文名称": "Call of Duty Modern Warfare Remastered",
+      "当前文件夹名称": "[风灵]《Call of Duty Modern Warfare Remastered》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0883",
+      "来源": "fling_archive",
+      "游戏英文名称": "Castlestorm",
+      "当前文件夹名称": "[风灵]《Castlestorm》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0886",
+      "来源": "fling_archive",
+      "游戏英文名称": "Crash Bandicoot N Sane Trilogy",
+      "当前文件夹名称": "[风灵]《Crash Bandicoot N Sane Trilogy》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0890",
+      "来源": "fling_archive",
+      "游戏英文名称": "D4 Dark Dreams Don't Die",
+      "当前文件夹名称": "[风灵]《D4 Dark Dreams Don't Die》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0892",
+      "来源": "fling_archive",
+      "游戏英文名称": "Danganronpa 2 Goodbye Despair",
+      "当前文件夹名称": "[风灵]《Danganronpa 2 Goodbye Despair》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0893",
+      "来源": "fling_archive",
+      "游戏英文名称": "Danganronpa Trigger Happy Havoc",
+      "当前文件夹名称": "[风灵]《Danganronpa Trigger Happy Havoc》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0894",
+      "来源": "fling_archive",
+      "游戏英文名称": "Danganronpa V3 Killing Harmony",
+      "当前文件夹名称": "[风灵]《Danganronpa V3 Killing Harmony》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0896",
+      "来源": "fling_archive",
+      "游戏英文名称": "Dark Souls II Scholar of the First Sin",
+      "当前文件夹名称": "[风灵]《Dark Souls II Scholar of the First Sin》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0898",
+      "来源": "fling_archive",
+      "游戏英文名称": "Dark Souls Remastered",
+      "当前文件夹名称": "[风灵]《Dark Souls Remastered》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0902",
+      "来源": "fling_archive",
+      "游戏英文名称": "Darksiders III",
+      "当前文件夹名称": "[风灵]《Darksiders III》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0903",
+      "来源": "fling_archive",
+      "游戏英文名称": "Darksiders Warmastered Edition",
+      "当前文件夹名称": "[风灵]《Darksiders Warmastered Edition》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0906",
+      "来源": "fling_archive",
+      "游戏英文名称": "Dead Island: Riptide",
+      "当前文件夹名称": "[风灵]《Dead Island_ Riptide》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0910",
+      "来源": "fling_archive",
+      "游戏英文名称": "Dead or Alive 5 Last Round",
+      "当前文件夹名称": "[风灵]《Dead or Alive 5 Last Round》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0915",
+      "来源": "fling_archive",
+      "游戏英文名称": "Deus Ex Mankind Divided",
+      "当前文件夹名称": "[风灵]《Deus Ex Mankind Divided》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0917",
+      "来源": "fling_archive",
+      "游戏英文名称": "Devil May Cry 1 HD",
+      "当前文件夹名称": "[风灵]《鬼泣1：HD》修改器",
+      "可靠中文名": "鬼泣1：HD",
+      "目标文件夹名称": "[风灵]《鬼泣1：HD》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0918",
+      "来源": "fling_archive",
+      "游戏英文名称": "Devil May Cry 2 HD",
+      "当前文件夹名称": "[风灵]《鬼泣2：HD》修改器",
+      "可靠中文名": "鬼泣2：HD",
+      "目标文件夹名称": "[风灵]《鬼泣2：HD》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0919",
+      "来源": "fling_archive",
+      "游戏英文名称": "Devil May Cry 3 HD",
+      "当前文件夹名称": "[风灵]《鬼泣3：HD》修改器",
+      "可靠中文名": "鬼泣3：HD",
+      "目标文件夹名称": "[风灵]《鬼泣3：HD》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0920",
+      "来源": "fling_archive",
+      "游戏英文名称": "Devil May Cry 4 Special Edition",
+      "当前文件夹名称": "[风灵]《Devil May Cry 4 Special Edition》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0923",
+      "来源": "fling_archive",
+      "游戏英文名称": "DiRT Rally",
+      "当前文件夹名称": "[风灵]《DiRT Rally》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0927",
+      "来源": "fling_archive",
+      "游戏英文名称": "Dishonored Death of the Outsider",
+      "当前文件夹名称": "[风灵]《Dishonored Death of the Outsider》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0930",
+      "来源": "fling_archive",
+      "游戏英文名称": "Divinity Original Sin 2 Definitive Edition",
+      "当前文件夹名称": "[风灵]《Divinity Original Sin 2 Definitive Edition》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0932",
+      "来源": "fling_archive",
+      "游戏英文名称": "DmC: Devil May Cry",
+      "当前文件夹名称": "[风灵]《DmC：鬼泣》修改器",
+      "可靠中文名": "DmC：鬼泣",
+      "目标文件夹名称": "[风灵]《DmC：鬼泣》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0933",
+      "来源": "fling_archive",
+      "游戏英文名称": "Doom 3 BFG Edition",
+      "当前文件夹名称": "[风灵]《毁灭战士3：BFG》修改器",
+      "可靠中文名": "毁灭战士3：BFG",
+      "目标文件夹名称": "[风灵]《毁灭战士3：BFG》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0934",
+      "来源": "fling_archive",
+      "游戏英文名称": "Double Dragon IV",
+      "当前文件夹名称": "[风灵]《Double Dragon IV》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0936",
+      "来源": "fling_archive",
+      "游戏英文名称": "Dragon Age Inquisition",
+      "当前文件夹名称": "[风灵]《Dragon Age Inquisition》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0937",
+      "来源": "fling_archive",
+      "游戏英文名称": "Dragon Ball XenoVerse",
+      "当前文件夹名称": "[风灵]《Dragon Ball XenoVerse》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0938",
+      "来源": "fling_archive",
+      "游戏英文名称": "Dragon Ball Xenoverse 2",
+      "当前文件夹名称": "[风灵]《Dragon Ball Xenoverse 2》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0939",
+      "来源": "fling_archive",
+      "游戏英文名称": "Dragon Ball Xenoverse 2",
+      "当前文件夹名称": "[风灵]《Dragon Ball Xenoverse 2》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0940",
+      "来源": "fling_archive",
+      "游戏英文名称": "Dragon Quest Heroes",
+      "当前文件夹名称": "[风灵]《Dragon Quest Heroes》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0941",
+      "来源": "fling_archive",
+      "游戏英文名称": "Dragon Quest Heroes II",
+      "当前文件夹名称": "[风灵]《Dragon Quest Heroes II》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0943",
+      "来源": "fling_archive",
+      "游戏英文名称": "Dragon.Ball.FighterZ",
+      "当前文件夹名称": "[风灵]《Dragon.Ball.FighterZ》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0944",
+      "来源": "fling_archive",
+      "游戏英文名称": "Dragons Dogma Dark Arisen",
+      "当前文件夹名称": "[风灵]《Dragons Dogma Dark Arisen》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0949",
+      "来源": "fling_archive",
+      "游戏英文名称": "Eador-Masters of the Broken World",
+      "当前文件夹名称": "[风灵]《Eador-Masters of the Broken World》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0950",
+      "来源": "fling_archive",
+      "游戏英文名称": "Earthlock Festival of Magic",
+      "当前文件夹名称": "[风灵]《Earthlock Festival of Magic》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0951",
+      "来源": "fling_archive",
+      "游戏英文名称": "Eiyuu Densetsu Ao no Kiseki",
+      "当前文件夹名称": "[风灵]《Eiyuu Densetsu Ao no Kiseki》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0958",
+      "来源": "fling_archive",
+      "游戏英文名称": "Expeditions Viking",
+      "当前文件夹名称": "[风灵]《Expeditions Viking》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0960",
+      "来源": "fling_archive",
+      "游戏英文名称": "FINAL FANTASY TYPE-0 HD",
+      "当前文件夹名称": "[风灵]《最终幻想零式HD》修改器",
+      "可靠中文名": "最终幻想零式HD",
+      "目标文件夹名称": "[风灵]《最终幻想零式HD》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0963",
+      "来源": "fling_archive",
+      "游戏英文名称": "Fairy Fencer F",
+      "当前文件夹名称": "[风灵]《妖精剑士F》修改器",
+      "可靠中文名": "妖精剑士F",
+      "目标文件夹名称": "[风灵]《妖精剑士F》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0964",
+      "来源": "fling_archive",
+      "游戏英文名称": "Fairy Fencer F Advent Dark Force",
+      "当前文件夹名称": "[风灵]《妖精剑士F：邪神降临》修改器",
+      "可靠中文名": "妖精剑士F：邪神降临",
+      "目标文件夹名称": "[风灵]《妖精剑士F：邪神降临》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0966",
+      "来源": "fling_archive",
+      "游戏英文名称": "Fallen Legion Plus",
+      "当前文件夹名称": "[风灵]《Fallen Legion Plus》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0973",
+      "来源": "fling_archive",
+      "游戏英文名称": "Far Cry New Dawn",
+      "当前文件夹名称": "[风灵]《Far Cry New Dawn》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0975",
+      "来源": "fling_archive",
+      "游戏英文名称": "Fate EXTELLA",
+      "当前文件夹名称": "[风灵]《Fate EXTELLA》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0976",
+      "来源": "fling_archive",
+      "游戏英文名称": "Fate EXTELLA LINK",
+      "当前文件夹名称": "[风灵]《Fate EXTELLA LINK》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0978",
+      "来源": "fling_archive",
+      "游戏英文名称": "Final Fantasy X HD Remaster",
+      "当前文件夹名称": "[风灵]《Final Fantasy X HD Remaster》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0979",
+      "来源": "fling_archive",
+      "游戏英文名称": "Final Fantasy X-2 HD Remaster",
+      "当前文件夹名称": "[风灵]《Final Fantasy X-2 HD Remaster》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0980",
+      "来源": "fling_archive",
+      "游戏英文名称": "Final Fantasy XII The Zodiac Age",
+      "当前文件夹名称": "[风灵]《Final Fantasy XII The Zodiac Age》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0981",
+      "来源": "fling_archive",
+      "游戏英文名称": "Final Fantasy XIII-2",
+      "当前文件夹名称": "[风灵]《Final Fantasy XIII-2》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0982",
+      "来源": "fling_archive",
+      "游戏英文名称": "Final Fantasy XV Windows Edition",
+      "当前文件夹名称": "[风灵]《最终幻想15 Windows版》修改器",
+      "可靠中文名": "最终幻想15 Windows版",
+      "目标文件夹名称": "[风灵]《最终幻想15 Windows版》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "0985",
+      "来源": "fling_archive",
+      "游戏英文名称": "Furi",
+      "当前文件夹名称": "[风灵]《Furi》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "Furi"
+    },
+    {
+      "序号": "0986",
+      "来源": "fling_archive",
+      "游戏英文名称": "GUILTY GEAR 2 OVERTURE",
+      "当前文件夹名称": "[风灵]《GUILTY GEAR 2 OVERTURE》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0987",
+      "来源": "fling_archive",
+      "游戏英文名称": "Galactic Civilizations III",
+      "当前文件夹名称": "[风灵]《Galactic Civilizations III》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0989",
+      "来源": "fling_archive",
+      "游戏英文名称": "Ghostbusters",
+      "当前文件夹名称": "[风灵]《Ghostbusters》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0990",
+      "来源": "fling_archive",
+      "游戏英文名称": "God Eater 2 Rage Burst",
+      "当前文件夹名称": "[风灵]《God Eater 2 Rage Burst》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0991",
+      "来源": "fling_archive",
+      "游戏英文名称": "God Eater 3",
+      "当前文件夹名称": "[风灵]《God Eater 3》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0992",
+      "来源": "fling_archive",
+      "游戏英文名称": "God Eater Resurrection",
+      "当前文件夹名称": "[风灵]《God Eater Resurrection》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0993",
+      "来源": "fling_archive",
+      "游戏英文名称": "Grand Ages Medieval",
+      "当前文件夹名称": "[风灵]《Grand Ages Medieval》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0998",
+      "来源": "fling_archive",
+      "游戏英文名称": "GuJian 3",
+      "当前文件夹名称": "[风灵]《GuJian 3》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "0999",
+      "来源": "fling_archive",
+      "游戏英文名称": "Guilty Gear Xrd -Sign-",
+      "当前文件夹名称": "[风灵]《Guilty Gear Xrd -Sign-》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1002",
+      "来源": "fling_archive",
+      "游戏英文名称": "HITMAN.2",
+      "当前文件夹名称": "[风灵]《HITMAN.2》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1006",
+      "来源": "fling_archive",
+      "游戏英文名称": "Hellblade Senuas Sacrifice",
+      "当前文件夹名称": "[风灵]《Hellblade Senuas Sacrifice》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1009",
+      "来源": "fling_archive",
+      "游戏英文名称": "Homefront The Revolution",
+      "当前文件夹名称": "[风灵]《Homefront The Revolution》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1010",
+      "来源": "fling_archive",
+      "游戏英文名称": "Homeworld Deserts of Kharak",
+      "当前文件夹名称": "[风灵]《Homeworld Deserts of Kharak》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1012",
+      "来源": "fling_archive",
+      "游戏英文名称": "Hyperdevotion Noire Goddess Black Heart",
+      "当前文件夹名称": "[风灵]《Hyperdevotion Noire Goddess Black Heart》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1014",
+      "来源": "fling_archive",
+      "游戏英文名称": "Hyperdimension Neptunia ReBirth2",
+      "当前文件夹名称": "[风灵]《Hyperdimension Neptunia ReBirth2》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1016",
+      "来源": "fling_archive",
+      "游戏英文名称": "Hyperdimension Neptunia U Action Unleashed",
+      "当前文件夹名称": "[风灵]《Hyperdimension Neptunia U Action Unleashed》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1018",
+      "来源": "fling_archive",
+      "游戏英文名称": "I am Setsuna",
+      "当前文件夹名称": "[风灵]《I am Setsuna》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1019",
+      "来源": "fling_archive",
+      "游戏英文名称": "Imperator Rome",
+      "当前文件夹名称": "[风灵]《Imperator Rome》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1023",
+      "来源": "fling_archive",
+      "游戏英文名称": "Jump Force",
+      "当前文件夹名称": "[风灵]《Jump大乱斗》修改器",
+      "可靠中文名": "Jump大乱斗",
+      "目标文件夹名称": "[风灵]《Jump大乱斗》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1024",
+      "来源": "fling_archive",
+      "游戏英文名称": "Jurassic World Evolution",
+      "当前文件夹名称": "[风灵]《Jurassic World Evolution》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1028",
+      "来源": "fling_archive",
+      "游戏英文名称": "Kingdom Come Deliverance",
+      "当前文件夹名称": "[风灵]《Kingdom Come Deliverance》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1029",
+      "来源": "fling_archive",
+      "游戏英文名称": "Kingdom New Lands",
+      "当前文件夹名称": "[风灵]《Kingdom New Lands》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1032",
+      "来源": "fling_archive",
+      "游戏英文名称": "LEGO MARVELs Avengers",
+      "当前文件夹名称": "[风灵]《LEGO MARVELs Avengers》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1033",
+      "来源": "fling_archive",
+      "游戏英文名称": "LEGO Star Wars The Force Awakens",
+      "当前文件夹名称": "[风灵]《LEGO Star Wars The Force Awakens》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1035",
+      "来源": "fling_archive",
+      "游戏英文名称": "Lego Marvel Super Heroes",
+      "当前文件夹名称": "[风灵]《Lego Marvel Super Heroes》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1036",
+      "来源": "fling_archive",
+      "游戏英文名称": "Life is Feudal Forest Village",
+      "当前文件夹名称": "[风灵]《Life is Feudal Forest Village》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1037",
+      "来源": "fling_archive",
+      "游戏英文名称": "Lightning Returns Final Fantasy XIII",
+      "当前文件夹名称": "[风灵]《Lightning Returns Final Fantasy XIII》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1039",
+      "来源": "fling_archive",
+      "游戏英文名称": "Lords Of The Fallen",
+      "当前文件夹名称": "[风灵]《Lords Of The Fallen》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1047",
+      "来源": "fling_archive",
+      "游戏英文名称": "Marvel vs Capcom Infinite",
+      "当前文件夹名称": "[风灵]《Marvel vs Capcom Infinite》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1048",
+      "来源": "fling_archive",
+      "游戏英文名称": "Mass Effect 3",
+      "当前文件夹名称": "[风灵]《Mass Effect 3》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1049",
+      "来源": "fling_archive",
+      "游戏英文名称": "Mass Effect Andromeda",
+      "当前文件夹名称": "[风灵]《Mass Effect Andromeda》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1052",
+      "来源": "fling_archive",
+      "游戏英文名称": "Mega Man 11",
+      "当前文件夹名称": "[风灵]《Mega Man 11》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1053",
+      "来源": "fling_archive",
+      "游戏英文名称": "Megadimension Neptunia VII",
+      "当前文件夹名称": "[风灵]《新次元游戏：海王星VII》修改器",
+      "可靠中文名": "新次元游戏：海王星VII",
+      "目标文件夹名称": "[风灵]《新次元游戏：海王星VII》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1054",
+      "来源": "fling_archive",
+      "游戏英文名称": "Metal Gear Solid V The Phantom Pain",
+      "当前文件夹名称": "[风灵]《Metal Gear Solid V The Phantom Pain》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1055",
+      "来源": "fling_archive",
+      "游戏英文名称": "Metal Gear Solid V: Ground Zeroes",
+      "当前文件夹名称": "[风灵]《Metal Gear Solid V_ Ground Zeroes》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1058",
+      "来源": "fling_archive",
+      "游戏英文名称": "Middle-earth Shadow of War",
+      "当前文件夹名称": "[风灵]《Middle-earth Shadow of War》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1060",
+      "来源": "fling_archive",
+      "游戏英文名称": "Might and Magic Heroes VII",
+      "当前文件夹名称": "[风灵]《Might and Magic Heroes VII》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1061",
+      "来源": "fling_archive",
+      "游戏英文名称": "Mighty No. 9",
+      "当前文件夹名称": "[风灵]《Mighty No. 9》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1064",
+      "来源": "fling_archive",
+      "游戏英文名称": "My Hero Ones Justice",
+      "当前文件夹名称": "[风灵]《My Hero Ones Justice》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1066",
+      "来源": "fling_archive",
+      "游戏英文名称": "NARUTO SHIPPUDEN Ultimate Ninja STORM 3 Full Burst HD",
+      "当前文件夹名称": "[风灵]《NARUTO SHIPPUDEN Ultimate Ninja STORM 3 Full Burst HD》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1067",
+      "来源": "fling_archive",
+      "游戏英文名称": "NBA 2K13",
+      "当前文件夹名称": "[风灵]《NBA 2K13》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "NBA 2K13"
+    },
+    {
+      "序号": "1068",
+      "来源": "fling_archive",
+      "游戏英文名称": "NBA 2K16",
+      "当前文件夹名称": "[风灵]《NBA 2K16》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "NBA 2K16"
+    },
+    {
+      "序号": "1069",
+      "来源": "fling_archive",
+      "游戏英文名称": "NBA 2K17",
+      "当前文件夹名称": "[风灵]《NBA 2K17》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "NBA 2K17"
+    },
+    {
+      "序号": "1070",
+      "来源": "fling_archive",
+      "游戏英文名称": "NBA 2K18",
+      "当前文件夹名称": "[风灵]《NBA 2K18》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "NBA 2K18"
+    },
+    {
+      "序号": "1071",
+      "来源": "fling_archive",
+      "游戏英文名称": "NBA 2K19",
+      "当前文件夹名称": "[风灵]《NBA 2K19》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "NBA 2K19"
+    },
+    {
+      "序号": "1073",
+      "来源": "fling_archive",
+      "游戏英文名称": "Naruto Shippuden Ultimate Ninja Storm 2",
+      "当前文件夹名称": "[风灵]《Naruto Shippuden Ultimate Ninja Storm 2》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1074",
+      "来源": "fling_archive",
+      "游戏英文名称": "Naruto Shippuden Ultimate Ninja Storm 4",
+      "当前文件夹名称": "[风灵]《Naruto Shippuden Ultimate Ninja Storm 4》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1075",
+      "来源": "fling_archive",
+      "游戏英文名称": "Naruto Ultimate Ninja Storm",
+      "当前文件夹名称": "[风灵]《Naruto Ultimate Ninja Storm》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1076",
+      "来源": "fling_archive",
+      "游戏英文名称": "Necropolis",
+      "当前文件夹名称": "[风灵]《Necropolis》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1079",
+      "来源": "fling_archive",
+      "游戏英文名称": "Need for Speed: Rivals",
+      "当前文件夹名称": "[风灵]《Need for Speed_ Rivals》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1080",
+      "来源": "fling_archive",
+      "游戏英文名称": "Ni no Kuni II Revenant Kingdom",
+      "当前文件夹名称": "[风灵]《Ni no Kuni II Revenant Kingdom》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1081",
+      "来源": "fling_archive",
+      "游戏英文名称": "NieR Automata",
+      "当前文件夹名称": "[风灵]《NieR Automata》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1083",
+      "来源": "fling_archive",
+      "游戏英文名称": "Nights of Azure 2 Bride of The New Moon",
+      "当前文件夹名称": "[风灵]《Nights of Azure 2 Bride of The New Moon》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1084",
+      "来源": "fling_archive",
+      "游戏英文名称": "Nioh Complete Edition",
+      "当前文件夹名称": "[风灵]《Nioh Complete Edition》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1085",
+      "来源": "fling_archive",
+      "游戏英文名称": "No Mans Sky",
+      "当前文件夹名称": "[风灵]《No Mans Sky》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1086",
+      "来源": "fling_archive",
+      "游戏英文名称": "Nobunagas Ambition Taishi",
+      "当前文件夹名称": "[风灵]《Nobunagas Ambition Taishi》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1088",
+      "来源": "fling_archive",
+      "游戏英文名称": "OKAMI HD",
+      "当前文件夹名称": "[风灵]《OKAMI HD》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1089",
+      "来源": "fling_archive",
+      "游戏英文名称": "One Piece Burning Blood",
+      "当前文件夹名称": "[风灵]《One Piece Burning Blood》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1090",
+      "来源": "fling_archive",
+      "游戏英文名称": "One Piece Pirate Warriors 3",
+      "当前文件夹名称": "[风灵]《One Piece Pirate Warriors 3》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1091",
+      "来源": "fling_archive",
+      "游戏英文名称": "One Piece Unlimited World Red",
+      "当前文件夹名称": "[风灵]《One Piece Unlimited World Red》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1092",
+      "来源": "fling_archive",
+      "游戏英文名称": "One Piece World Seeker",
+      "当前文件夹名称": "[风灵]《One Piece World Seeker》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1093",
+      "来源": "fling_archive",
+      "游戏英文名称": "Onechanbara Z2 Chaos",
+      "当前文件夹名称": "[风灵]《Onechanbara Z2 Chaos》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1094",
+      "来源": "fling_archive",
+      "游戏英文名称": "Onimusha Warlords",
+      "当前文件夹名称": "[风灵]《Onimusha Warlords》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1100",
+      "来源": "fling_archive",
+      "游戏英文名称": "Overcooked 2",
+      "当前文件夹名称": "[风灵]《Overcooked 2》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1101",
+      "来源": "fling_archive",
+      "游戏英文名称": "Overlord Fellowship of Evil",
+      "当前文件夹名称": "[风灵]《Overlord Fellowship of Evil》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1102",
+      "来源": "fling_archive",
+      "游戏英文名称": "PAL 6",
+      "当前文件夹名称": "[风灵]《PAL 6》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1105",
+      "来源": "fling_archive",
+      "游戏英文名称": "Pathfinder Kingmaker",
+      "当前文件夹名称": "[风灵]《Pathfinder Kingmaker》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1106",
+      "来源": "fling_archive",
+      "游戏英文名称": "Phantom Brave PC",
+      "当前文件夹名称": "[风灵]《Phantom Brave PC》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1108",
+      "来源": "fling_archive",
+      "游戏英文名称": "Pillars of Eternity II Deadfire",
+      "当前文件夹名称": "[风灵]《Pillars of Eternity II Deadfire》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1110",
+      "来源": "fling_archive",
+      "游戏英文名称": "Police Tactics Imperio",
+      "当前文件夹名称": "[风灵]《Police Tactics Imperio》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1121",
+      "来源": "fling_archive",
+      "游戏英文名称": "Ravens Cry",
+      "当前文件夹名称": "[风灵]《Ravens Cry》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1125",
+      "来源": "fling_archive",
+      "游戏英文名称": "Renegade Ops",
+      "当前文件夹名称": "[风灵]《Renegade Ops》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1126",
+      "来源": "fling_archive",
+      "游戏英文名称": "Resident Evil 0 HD REMASTER",
+      "当前文件夹名称": "[风灵]《Resident Evil 0 HD REMASTER》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1130",
+      "来源": "fling_archive",
+      "游戏英文名称": "Resident Evil 7 Biohazard",
+      "当前文件夹名称": "[风灵]《Resident Evil 7 Biohazard》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1132",
+      "来源": "fling_archive",
+      "游戏英文名称": "Resident Evil Revelations 2",
+      "当前文件夹名称": "[风灵]《Resident Evil Revelations 2》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1133",
+      "来源": "fling_archive",
+      "游戏英文名称": "Resident Evil: Biohazard HD Remaster",
+      "当前文件夹名称": "[风灵]《生化危机HD重制版》修改器",
+      "可靠中文名": "生化危机HD重制版",
+      "目标文件夹名称": "[风灵]《生化危机HD重制版》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1134",
+      "来源": "fling_archive",
+      "游戏英文名称": "Resident Evil: Revelations HD",
+      "当前文件夹名称": "[风灵]《生化危机：启示录HD》修改器",
+      "可靠中文名": "生化危机：启示录HD",
+      "目标文件夹名称": "[风灵]《生化危机：启示录HD》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1135",
+      "来源": "fling_archive",
+      "游戏英文名称": "Resonance of Fate End of Eternity 4K HD Edition",
+      "当前文件夹名称": "[风灵]《Resonance of Fate End of Eternity 4K HD Edition》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1138",
+      "来源": "fling_archive",
+      "游戏英文名称": "Rise and Shine",
+      "当前文件夹名称": "[风灵]《Rise and Shine》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1141",
+      "来源": "fling_archive",
+      "游戏英文名称": "River City Ransom Underground",
+      "当前文件夹名称": "[风灵]《River City Ransom Underground》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1145",
+      "来源": "fling_archive",
+      "游戏英文名称": "SENRAN KAGURA Burst Re Newal",
+      "当前文件夹名称": "[风灵]《SENRAN KAGURA Burst Re Newal》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1147",
+      "来源": "fling_archive",
+      "游戏英文名称": "Saint Seiya Soldiers Soul",
+      "当前文件夹名称": "[风灵]《Saint Seiya Soldiers Soul》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1149",
+      "来源": "fling_archive",
+      "游戏英文名称": "Saints Row: Gat Out of Hell",
+      "当前文件夹名称": "[风灵]《Saints Row_ Gat Out of Hell》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1154",
+      "来源": "fling_archive",
+      "游戏英文名称": "Sangokushi 12 PK",
+      "当前文件夹名称": "[风灵]《三国志12：PK版》修改器",
+      "可靠中文名": "三国志12：PK版",
+      "目标文件夹名称": "[风灵]《三国志12：PK版》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1156",
+      "来源": "fling_archive",
+      "游戏英文名称": "Sekiro Shadows Die Twice",
+      "当前文件夹名称": "[风灵]《Sekiro Shadows Die Twice》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1158",
+      "来源": "fling_archive",
+      "游戏英文名称": "Senran Kagura Peach Beach Splash",
+      "当前文件夹名称": "[风灵]《Senran Kagura Peach Beach Splash》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1159",
+      "来源": "fling_archive",
+      "游戏英文名称": "Senran Kagura Shinovi Versus",
+      "当前文件夹名称": "[风灵]《Senran Kagura Shinovi Versus》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1160",
+      "来源": "fling_archive",
+      "游戏英文名称": "Shadow Tactics Blades of the Shogun",
+      "当前文件夹名称": "[风灵]《Shadow Tactics Blades of the Shogun》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1162",
+      "来源": "fling_archive",
+      "游戏英文名称": "Shenmue 1 HD",
+      "当前文件夹名称": "[风灵]《莎木1 HD》修改器",
+      "可靠中文名": "莎木1 HD",
+      "目标文件夹名称": "[风灵]《莎木1 HD》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1163",
+      "来源": "fling_archive",
+      "游戏英文名称": "Shenmue 2 HD",
+      "当前文件夹名称": "[风灵]《莎木2 HD》修改器",
+      "可靠中文名": "莎木2 HD",
+      "目标文件夹名称": "[风灵]《莎木2 HD》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1165",
+      "来源": "fling_archive",
+      "游戏英文名称": "Shining Resonance Refrain",
+      "当前文件夹名称": "[风灵]《光明之响Refrain》修改器",
+      "可靠中文名": "光明之响Refrain",
+      "目标文件夹名称": "[风灵]《光明之响Refrain》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1167",
+      "来源": "fling_archive",
+      "游戏英文名称": "Sid Meiers Civilization VI",
+      "当前文件夹名称": "[风灵]《Sid Meiers Civilization VI》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1168",
+      "来源": "fling_archive",
+      "游戏英文名称": "Skyhill",
+      "当前文件夹名称": "[风灵]《Skyhill》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1170",
+      "来源": "fling_archive",
+      "游戏英文名称": "Sniper Ghost Warrior 2",
+      "当前文件夹名称": "[风灵]《Sniper Ghost Warrior 2》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1171",
+      "来源": "fling_archive",
+      "游戏英文名称": "Sniper Ghost Warrior 3",
+      "当前文件夹名称": "[风灵]《Sniper Ghost Warrior 3》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1173",
+      "来源": "fling_archive",
+      "游戏英文名称": "Soulcalibur VI",
+      "当前文件夹名称": "[风灵]《Soulcalibur VI》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1174",
+      "来源": "fling_archive",
+      "游戏英文名称": "South Park The Fractured But Whole",
+      "当前文件夹名称": "[风灵]《South Park The Fractured But Whole》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1178",
+      "来源": "fling_archive",
+      "游戏英文名称": "Splinter Cell Blacklist",
+      "当前文件夹名称": "[风灵]《Splinter Cell Blacklist》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1184",
+      "来源": "fling_archive",
+      "游戏英文名称": "Street Fighter X Tekken",
+      "当前文件夹名称": "[风灵]《街头霸王X铁拳》修改器",
+      "可靠中文名": "街头霸王X铁拳",
+      "目标文件夹名称": "[风灵]《街头霸王X铁拳》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1185",
+      "来源": "fling_archive",
+      "游戏英文名称": "Styx Shards of Darkness",
+      "当前文件夹名称": "[风灵]《Styx Shards of Darkness》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1186",
+      "来源": "fling_archive",
+      "游戏英文名称": "Super Dragon Ball Heroes World Mission",
+      "当前文件夹名称": "[风灵]《Super Dragon Ball Heroes World Mission》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1187",
+      "来源": "fling_archive",
+      "游戏英文名称": "Superdimension Neptune VS Sega Hard Girls",
+      "当前文件夹名称": "[风灵]《超次元海王星VS世嘉少女》修改器",
+      "可靠中文名": "超次元海王星VS世嘉少女",
+      "目标文件夹名称": "[风灵]《超次元海王星VS世嘉少女》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1188",
+      "来源": "fling_archive",
+      "游戏英文名称": "Sword Art Online Fatal Bullet",
+      "当前文件夹名称": "[风灵]《Sword Art Online Fatal Bullet》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1189",
+      "来源": "fling_archive",
+      "游戏英文名称": "Sword Art Online Hollow Fragment",
+      "当前文件夹名称": "[风灵]《Sword Art Online Hollow Fragment》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1190",
+      "来源": "fling_archive",
+      "游戏英文名称": "Sword Art Online Hollow Realization",
+      "当前文件夹名称": "[风灵]《Sword Art Online Hollow Realization》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1191",
+      "来源": "fling_archive",
+      "游戏英文名称": "Sword Art Online Lost Song",
+      "当前文件夹名称": "[风灵]《Sword Art Online Lost Song》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1195",
+      "来源": "fling_archive",
+      "游戏英文名称": "Tale of Wuxia Prequel",
+      "当前文件夹名称": "[风灵]《Tale of Wuxia Prequel》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1198",
+      "来源": "fling_archive",
+      "游戏英文名称": "Tales of Vesperia Definitive Edition",
+      "当前文件夹名称": "[风灵]《Tales of Vesperia Definitive Edition》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1200",
+      "来源": "fling_archive",
+      "游戏英文名称": "Teenage Mutant Ninja Turtles Mutants in Manhattan",
+      "当前文件夹名称": "[风灵]《Teenage Mutant Ninja Turtles Mutants in Manhattan》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1201",
+      "来源": "fling_archive",
+      "游戏英文名称": "Tekken 7",
+      "当前文件夹名称": "[风灵]《Tekken 7》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1204",
+      "来源": "fling_archive",
+      "游戏英文名称": "The Elder Scrolls V Skyrim Special Edition",
+      "当前文件夹名称": "[风灵]《The Elder Scrolls V Skyrim Special Edition》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1209",
+      "来源": "fling_archive",
+      "游戏英文名称": "The Legend of Heroes Trails of Cold Steel",
+      "当前文件夹名称": "[风灵]《The Legend of Heroes Trails of Cold Steel》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1210",
+      "来源": "fling_archive",
+      "游戏英文名称": "The Legend of Heroes Trails of Cold Steel II",
+      "当前文件夹名称": "[风灵]《The Legend of Heroes Trails of Cold Steel II》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1215",
+      "来源": "fling_archive",
+      "游戏英文名称": "The Witcher 2 Enhanced Edition",
+      "当前文件夹名称": "[风灵]《The Witcher 2 Enhanced Edition》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1216",
+      "来源": "fling_archive",
+      "游戏英文名称": "The Witcher 3 Wild Hunt",
+      "当前文件夹名称": "[风灵]《The Witcher 3 Wild Hunt》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1219",
+      "来源": "fling_archive",
+      "游戏英文名称": "This is the Police",
+      "当前文件夹名称": "[风灵]《This is the Police》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1221",
+      "来源": "fling_archive",
+      "游戏英文名称": "Tokyo Xanadu eX+",
+      "当前文件夹名称": "[风灵]《东京迷城eX+》修改器",
+      "可靠中文名": "东京迷城eX+",
+      "目标文件夹名称": "[风灵]《东京迷城eX+》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1225",
+      "来源": "fling_archive",
+      "游戏英文名称": "Total War Attila",
+      "当前文件夹名称": "[风灵]《Total War Attila》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1226",
+      "来源": "fling_archive",
+      "游戏英文名称": "Total War Saga Thrones of Britannia",
+      "当前文件夹名称": "[风灵]《Total War Saga Thrones of Britannia》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1227",
+      "来源": "fling_archive",
+      "游戏英文名称": "Total War Warhammer",
+      "当前文件夹名称": "[风灵]《Total War Warhammer》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1228",
+      "来源": "fling_archive",
+      "游戏英文名称": "Total War Warhammer II",
+      "当前文件夹名称": "[风灵]《Total War Warhammer II》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1235",
+      "来源": "fling_archive",
+      "游戏英文名称": "Trine 3 The Artifacts of Power",
+      "当前文件夹名称": "[风灵]《Trine 3 The Artifacts of Power》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1238",
+      "来源": "fling_archive",
+      "游戏英文名称": "Two Worlds II HD Call of the Tenebrae",
+      "当前文件夹名称": "[风灵]《Two Worlds II HD Call of the Tenebrae》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1240",
+      "来源": "fling_archive",
+      "游戏英文名称": "Ultimate Marvel vs Capcom 3",
+      "当前文件夹名称": "[风灵]《终极漫画英雄vs卡普空3》修改器",
+      "可靠中文名": "终极漫画英雄vs卡普空3",
+      "目标文件夹名称": "[风灵]《终极漫画英雄vs卡普空3》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1242",
+      "来源": "fling_archive",
+      "游戏英文名称": "VALKYRIE DRIVE BHIKKHUNI",
+      "当前文件夹名称": "[风灵]《VALKYRIE DRIVE BHIKKHUNI》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1246",
+      "来源": "fling_archive",
+      "游戏英文名称": "Vikings Wolves of Midgard",
+      "当前文件夹名称": "[风灵]《Vikings Wolves of Midgard》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1248",
+      "来源": "fling_archive",
+      "游戏英文名称": "WWE 2K15",
+      "当前文件夹名称": "[风灵]《WWE 2K15》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "WWE 2K15"
+    },
+    {
+      "序号": "1249",
+      "来源": "fling_archive",
+      "游戏英文名称": "WWE 2K16",
+      "当前文件夹名称": "[风灵]《WWE 2K16》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "WWE 2K16"
+    },
+    {
+      "序号": "1250",
+      "来源": "fling_archive",
+      "游戏英文名称": "WWE 2K17",
+      "当前文件夹名称": "[风灵]《WWE 2K17》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "WWE 2K17"
+    },
+    {
+      "序号": "1251",
+      "来源": "fling_archive",
+      "游戏英文名称": "WWE 2K18",
+      "当前文件夹名称": "[风灵]《WWE 2K18》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "WWE 2K18"
+    },
+    {
+      "序号": "1252",
+      "来源": "fling_archive",
+      "游戏英文名称": "WWE 2K19",
+      "当前文件夹名称": "[风灵]《WWE 2K19》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "WWE 2K19"
+    },
+    {
+      "序号": "1260",
+      "来源": "fling_archive",
+      "游戏英文名称": "Wolfenstein II The New Colossus",
+      "当前文件夹名称": "[风灵]《Wolfenstein II The New Colossus》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1261",
+      "来源": "fling_archive",
+      "游戏英文名称": "Wolfenstein The Old Blood",
+      "当前文件夹名称": "[风灵]《Wolfenstein The Old Blood》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1266",
+      "来源": "fling_archive",
+      "游戏英文名称": "X4 Foundations",
+      "当前文件夹名称": "[风灵]《X4 Foundations》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1267",
+      "来源": "fling_archive",
+      "游戏英文名称": "Xuan-Yuan Sword 6",
+      "当前文件夹名称": "[风灵]《Xuan-Yuan Sword 6》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1270",
+      "来源": "fling_archive",
+      "游戏英文名称": "Yomawari Midnight Shadows",
+      "当前文件夹名称": "[风灵]《Yomawari Midnight Shadows》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1272",
+      "来源": "fling_archive",
+      "游戏英文名称": "Ys Memories of Celceta Steam",
+      "当前文件夹名称": "[风灵]《伊苏：塞尔塞塔的树海Steam版》修改器",
+      "可靠中文名": "伊苏：塞尔塞塔的树海Steam版",
+      "目标文件夹名称": "[风灵]《伊苏：塞尔塞塔的树海Steam版》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1274",
+      "来源": "fling_archive",
+      "游戏英文名称": "Ys VI The Ark of Napishtim",
+      "当前文件夹名称": "[风灵]《Ys VI The Ark of Napishtim》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1275",
+      "来源": "fling_archive",
+      "游戏英文名称": "Ys VIII Lacrimosa of Dana",
+      "当前文件夹名称": "[风灵]《Ys VIII Lacrimosa of Dana》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1279",
+      "来源": "fling_archive",
+      "游戏英文名称": "hack G.U. Last Recode",
+      "当前文件夹名称": "[风灵]《hack G.U. Last Recode》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1281",
+      "来源": "other",
+      "游戏英文名称": "A Plague Tale: Requiem",
+      "当前文件夹名称": "[Fullcodes]《A Plague Tale_ Requiem》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1302",
+      "来源": "other",
+      "游戏英文名称": "Assassin's Creed Unity",
+      "当前文件夹名称": "[MrAntiFun]《Assassin's Creed Unity》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1303",
+      "来源": "other",
+      "游戏英文名称": "Assassin's Creed Unity",
+      "当前文件夹名称": "[hex]《Assassin's Creed Unity》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1356",
+      "来源": "other",
+      "游戏英文名称": "Dead Space 2",
+      "当前文件夹名称": "[MrAntiFun]《Dead Space 2》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1358",
+      "来源": "other",
+      "游戏英文名称": "Death Road to Canada",
+      "当前文件夹名称": "[peizhaochen]《Death Road to Canada》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1359",
+      "来源": "other",
+      "游戏英文名称": "Devil May Cry 4: Special Edition",
+      "当前文件夹名称": "[微风吹散的羽翼]《Devil May Cry 4_ Special Edition》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1360",
+      "来源": "other",
+      "游戏英文名称": "Diablo II: Resurrected",
+      "当前文件夹名称": "[DoZerg]《暗黑破坏神II：狱火重生》角色编辑器",
+      "可靠中文名": "暗黑破坏神II：狱火重生",
+      "目标文件夹名称": "[DoZerg]《暗黑破坏神II：狱火重生》角色编辑器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1362",
+      "来源": "other",
+      "游戏英文名称": "Dungeon of the Endless",
+      "当前文件夹名称": "[MrAntiFun]《Dungeon of the Endless》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1366",
+      "来源": "other",
+      "游戏英文名称": "ELEX",
+      "当前文件夹名称": "[FutureX]《ELEX》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1376",
+      "来源": "other",
+      "游戏英文名称": "FTL: Faster Than Light",
+      "当前文件夹名称": "[MrAntiFun]《FTL：超越光速》修改器",
+      "可靠中文名": "FTL：超越光速",
+      "目标文件夹名称": "[MrAntiFun]《FTL：超越光速》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1380",
+      "来源": "other",
+      "游戏英文名称": "Flee, My Elven Ninja! 3D",
+      "当前文件夹名称": "[jx666]《精灵忍者逃走中 3D》修改器",
+      "可靠中文名": "精灵忍者逃走中 3D",
+      "目标文件夹名称": "[jx666]《精灵忍者逃走中 3D》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1381",
+      "来源": "other",
+      "游戏英文名称": "Forestia ~Farm Life in the Country~",
+      "当前文件夹名称": "[jx666]《Forestia～小镇的牧场生活～》修改器",
+      "可靠中文名": "Forestia～小镇的牧场生活～",
+      "目标文件夹名称": "[jx666]《Forestia～小镇的牧场生活～》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1396",
+      "来源": "other",
+      "游戏英文名称": "Grand Theft Auto Online",
+      "当前文件夹名称": "[OnelyMaker]《GTA在线模式》按键宏",
+      "可靠中文名": "GTA在线模式",
+      "目标文件夹名称": "[OnelyMaker]《GTA在线模式》按键宏",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1403",
+      "来源": "other",
+      "游戏英文名称": "Hentai Kanojo",
+      "当前文件夹名称": "[jx666]《Hentai Kanojo》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "Hentai Kanojo"
+    },
+    {
+      "序号": "1417",
+      "来源": "other",
+      "游戏英文名称": "Langrisser I & II",
+      "当前文件夹名称": "[peizhaochen]《梦幻模拟战 I & II》修改器",
+      "可靠中文名": "梦幻模拟战 I & II",
+      "目标文件夹名称": "[peizhaochen]《梦幻模拟战 I & II》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1447",
+      "来源": "other",
+      "游戏英文名称": "NBA 2K15",
+      "当前文件夹名称": "[limnono]《NBA 2K15》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "NBA 2K15"
+    },
+    {
+      "序号": "1448",
+      "来源": "other",
+      "游戏英文名称": "NBA 2K15",
+      "当前文件夹名称": "[游侠网]《NBA 2K15》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "NBA 2K15"
+    },
+    {
+      "序号": "1449",
+      "来源": "other",
+      "游戏英文名称": "NBA 2K17",
+      "当前文件夹名称": "[limnono]《NBA 2K17》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "NBA 2K17"
+    },
+    {
+      "序号": "1450",
+      "来源": "other",
+      "游戏英文名称": "NTR Master",
+      "当前文件夹名称": "[jx666]《NTR 大师》修改器",
+      "可靠中文名": "NTR 大师",
+      "目标文件夹名称": "[jx666]《NTR 大师》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1451",
+      "来源": "other",
+      "游戏英文名称": "NTR Soccer",
+      "当前文件夹名称": "[jx666]《NTR足球》修改器",
+      "可靠中文名": "NTR足球",
+      "目标文件夹名称": "[jx666]《NTR足球》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1454",
+      "来源": "other",
+      "游戏英文名称": "Need for Speed: Most Wanted",
+      "当前文件夹名称": "[阿忠]《Need for Speed_ Most Wanted》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1466",
+      "来源": "other",
+      "游戏英文名称": "PEAK",
+      "当前文件夹名称": "[未知]《PEAK》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "PEAK"
+    },
+    {
+      "序号": "1495",
+      "来源": "other",
+      "游戏英文名称": "Resist the succubus-The end of the female Knight",
+      "当前文件夹名称": "[jx666]《Resist the succubus-The end of the female Knight》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1507",
+      "来源": "other",
+      "游戏英文名称": "Sex, Secrets & Used Tech",
+      "当前文件夹名称": "[jx666]《修干嘛？二手3C店的闇营业》修改器",
+      "可靠中文名": "修干嘛？二手3C店的闇营业",
+      "目标文件夹名称": "[jx666]《修干嘛？二手3C店的闇营业》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1519",
+      "来源": "other",
+      "游戏英文名称": "Stoneshard",
+      "当前文件夹名称": "[Pixel32E]《Stoneshard》工具箱",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1536",
+      "来源": "other",
+      "游戏英文名称": "Terminator 2D: NO FATE",
+      "当前文件夹名称": "[LIRW]《终结者2D：NO FATE》修改器",
+      "可靠中文名": "终结者2D：NO FATE",
+      "目标文件夹名称": "[LIRW]《终结者2D：NO FATE》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1540",
+      "来源": "other",
+      "游戏英文名称": "The King of Fighters XV",
+      "当前文件夹名称": "[FutureX]《The King of Fighters XV》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1543",
+      "来源": "other",
+      "游戏英文名称": "The Lewd Ordeals of a Way-Too-Easy Genius Elf",
+      "当前文件夹名称": "[jx666]《过于纯情的天才精灵的H磨难》修改器",
+      "可靠中文名": "过于纯情的天才精灵的H磨难",
+      "目标文件夹名称": "[jx666]《过于纯情的天才精灵的H磨难》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1560",
+      "来源": "other",
+      "游戏英文名称": "Warriors Orochi Z",
+      "当前文件夹名称": "[allEnL]《无双大蛇Z》繁体中文版修改器",
+      "可靠中文名": "无双大蛇Z",
+      "目标文件夹名称": "[allEnL]《无双大蛇Z》繁体中文版修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 3,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1561",
+      "来源": "other",
+      "游戏英文名称": "Warriors Orochi Z",
+      "当前文件夹名称": "[闇之幻影]《无双大蛇Z》繁体中文版修改器",
+      "可靠中文名": "无双大蛇Z",
+      "目标文件夹名称": "[闇之幻影]《无双大蛇Z》繁体中文版修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 3,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1562",
+      "来源": "other",
+      "游戏英文名称": "Warriors Orochi Z",
+      "当前文件夹名称": "[闇之幻影]《无双大蛇Z》日文版修改器",
+      "可靠中文名": "无双大蛇Z",
+      "目标文件夹名称": "[闇之幻影]《无双大蛇Z》日文版修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 3,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1569",
+      "来源": "other",
+      "游戏英文名称": "X-Morph: Defense",
+      "当前文件夹名称": "[MrAntiFun]《X变体：防御》修改器",
+      "可靠中文名": "X变体：防御",
+      "目标文件夹名称": "[MrAntiFun]《X变体：防御》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 2,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1571",
+      "来源": "other",
+      "游戏英文名称": "Yakuza Rogue EX: Hikari Ayukawa",
+      "当前文件夹名称": "[jx666]《极道无赖EX：女警鲇川光》修改器",
+      "可靠中文名": "极道无赖EX：女警鲇川光",
+      "目标文件夹名称": "[jx666]《极道无赖EX：女警鲇川光》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1575",
+      "来源": "other",
+      "游戏英文名称": "none",
+      "当前文件夹名称": "[鸣叶月]《none》鸣叶月游戏助手",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1576",
+      "来源": "other",
+      "游戏英文名称": "none",
+      "当前文件夹名称": "[jx666]《none》UE 实时翻译 Mod",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1577",
+      "来源": "other",
+      "游戏英文名称": "none",
+      "当前文件夹名称": "[未知]《none》小斧头修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1578",
+      "来源": "other",
+      "游戏英文名称": "none",
+      "当前文件夹名称": "[Draff]《none》Xbox 成就解锁器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1579",
+      "来源": "other",
+      "游戏英文名称": "none",
+      "当前文件夹名称": "[gibbed]《none》Steam 成就管理器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1580",
+      "来源": "other",
+      "游戏英文名称": "none",
+      "当前文件夹名称": "[立秋]《none》立秋修改器盒子",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1591",
+      "来源": "ct_other",
+      "游戏英文名称": "Atelier Escha & Logy: Alchemists of the Dusk Sky DX",
+      "当前文件夹名称": "[bbfox]《爱丝卡＆罗吉的炼金工房 ～黄昏天空之炼金术士～ DX》修改器",
+      "可靠中文名": "爱丝卡＆罗吉的炼金工房 ～黄昏天空之炼金术士～ DX",
+      "目标文件夹名称": "[bbfox]《爱丝卡＆罗吉的炼金工房 ～黄昏天空之炼金术士～ DX》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1592",
+      "来源": "ct_other",
+      "游戏英文名称": "Atelier Ryza 2: Lost Legends & the Secret Fairy DX",
+      "当前文件夹名称": "[bbfox]《莱莎的炼金工房2 ~失落传说与秘密妖精~ DX》修改器",
+      "可靠中文名": "莱莎的炼金工房2 ~失落传说与秘密妖精~ DX",
+      "目标文件夹名称": "[bbfox]《莱莎的炼金工房2 ~失落传说与秘密妖精~ DX》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 2,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1593",
+      "来源": "ct_other",
+      "游戏英文名称": "Atelier Ryza: Ever Darkness & the Secret Hideout DX",
+      "当前文件夹名称": "[bbfox]《莱莎的炼金工房 ~常暗女王与秘密藏身处~ DX》修改器",
+      "可靠中文名": "莱莎的炼金工房 ~常暗女王与秘密藏身处~ DX",
+      "目标文件夹名称": "[bbfox]《莱莎的炼金工房 ~常暗女王与秘密藏身处~ DX》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 2,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1625",
+      "来源": "ct_other",
+      "游戏英文名称": "DRAGON QUEST III HD-2D Remake",
+      "当前文件夹名称": "[DrummerIX]《勇者斗恶龙3：HD-2D重制版》修改器",
+      "可靠中文名": "勇者斗恶龙3：HD-2D重制版",
+      "目标文件夹名称": "[DrummerIX]《勇者斗恶龙3：HD-2D重制版》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1650",
+      "来源": "ct_other",
+      "游戏英文名称": "Dragon Quest Monsters: The Dark Prince",
+      "当前文件夹名称": "[DrummerIX]《Dragon Quest Monsters_ The Dark Prince》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1661",
+      "来源": "ct_other",
+      "游戏英文名称": "ENDER LILIES: Quietus of the Knights",
+      "当前文件夹名称": "[未知]《ENDER LILIES_ Quietus of the Knights》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1670",
+      "来源": "ct_other",
+      "游戏英文名称": "Europa Universalis IV",
+      "当前文件夹名称": "[Namelessy]《Europa Universalis IV》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1671",
+      "来源": "ct_other",
+      "游戏英文名称": "FINAL FANTASY TACTICS - The Ivalice Chronicles",
+      "当前文件夹名称": "[xiao]《FINAL FANTASY TACTICS - The Ivalice Chronicles》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1683",
+      "来源": "ct_other",
+      "游戏英文名称": "God Forsaken",
+      "当前文件夹名称": "[Patka]《God Forsaken》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1685",
+      "来源": "ct_other",
+      "游戏英文名称": "Granblue Fantasy: Relink",
+      "当前文件夹名称": "[Moma]《碧蓝幻想：RELINK》修改器",
+      "可靠中文名": "碧蓝幻想：RELINK",
+      "目标文件夹名称": "[Moma]《碧蓝幻想：RELINK》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 3,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1686",
+      "来源": "ct_other",
+      "游戏英文名称": "Granblue Fantasy: Relink",
+      "当前文件夹名称": "[NidasBot]《碧蓝幻想：RELINK》修改器",
+      "可靠中文名": "碧蓝幻想：RELINK",
+      "目标文件夹名称": "[NidasBot]《碧蓝幻想：RELINK》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 3,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1739",
+      "来源": "ct_other",
+      "游戏英文名称": "NBA 2K15",
+      "当前文件夹名称": "[游龙附凤]《NBA 2K15》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "NBA 2K15"
+    },
+    {
+      "序号": "1758",
+      "来源": "ct_other",
+      "游戏英文名称": "Princess Maker 2 Refine",
+      "当前文件夹名称": "[yjb]《美少女梦幻物语 2 Refine》修改器",
+      "可靠中文名": "美少女梦幻物语 2 Refine",
+      "目标文件夹名称": "[yjb]《美少女梦幻物语 2 Refine》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1759",
+      "来源": "ct_other",
+      "游戏英文名称": "R.I.P. - Reincarnation Insurance Program",
+      "当前文件夹名称": "[Patka]《轮回保险公司R.I.P》修改器",
+      "可靠中文名": "轮回保险公司R.I.P.",
+      "目标文件夹名称": "[Patka]《轮回保险公司R.I.P》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1772",
+      "来源": "ct_other",
+      "游戏英文名称": "Sand Land",
+      "当前文件夹名称": "[Cielos]《Sand Land》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1778",
+      "来源": "ct_other",
+      "游戏英文名称": "Songs of Silence",
+      "当前文件夹名称": "[wzslrb]《Songs of Silence》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1789",
+      "来源": "ct_other",
+      "游戏英文名称": "Tales of Graces f Remastered",
+      "当前文件夹名称": "[3DM]《美德传奇fRemastered》修改器",
+      "可靠中文名": "美德传奇fRemastered",
+      "目标文件夹名称": "[3DM]《美德传奇fRemastered》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 3,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1795",
+      "来源": "ct_other",
+      "游戏英文名称": "The King is Watching",
+      "当前文件夹名称": "[peak12489]《The King is Watching》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1803",
+      "来源": "ct_other",
+      "游戏英文名称": "Uncharted Waters IV HD Version",
+      "当前文件夹名称": "[未知]《大航海时代4：威力加强HD版》修改器",
+      "可靠中文名": "大航海时代4：威力加强HD版",
+      "目标文件夹名称": "[未知]《大航海时代4：威力加强HD版》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 2,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1805",
+      "来源": "ct_other",
+      "游戏英文名称": "V-LOVER!",
+      "当前文件夹名称": "[faqqq]《请成为最能干的VTuber吧！》修改器",
+      "可靠中文名": "请成为最能干的VTuber吧！",
+      "目标文件夹名称": "[faqqq]《请成为最能干的VTuber吧！》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1808",
+      "来源": "ct_other",
+      "游戏英文名称": "Wakayama's NTR Classroom",
+      "当前文件夹名称": "[jx666]《若山先生的NTR教室》修改器",
+      "可靠中文名": "若山先生的NTR教室",
+      "目标文件夹名称": "[jx666]《若山先生的NTR教室》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1813",
+      "来源": "ct_other",
+      "游戏英文名称": "Xanadu Next",
+      "当前文件夹名称": "[未知]《迷城的国度Next》修改器",
+      "可靠中文名": "迷城的国度Next",
+      "目标文件夹名称": "[未知]《迷城的国度Next》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1827",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "20XX",
+      "当前文件夹名称": "[The Cheat Script]《20XX》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "20XX"
+    },
+    {
+      "序号": "1828",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "30XX",
+      "当前文件夹名称": "[The Cheat Script]《30XX》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1829",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "7th Domain Tree of Chaos",
+      "当前文件夹名称": "[The Cheat Script]《7th Domain Tree of Chaos》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1831",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "9 Kings",
+      "当前文件夹名称": "[The Cheat Script]《9 Kings》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "9 Kings"
+    },
+    {
+      "序号": "1835",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "911 Operator - Search and Rescue",
+      "当前文件夹名称": "[The Cheat Script]《911 Operator - Search and Rescue》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1841",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "AI Limit",
+      "当前文件夹名称": "[The Cheat Script]《AI Limit》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1842",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "AK-xolotl",
+      "当前文件夹名称": "[The Cheat Script]《AK蝾螈大作战》修改器",
+      "可靠中文名": "AK蝾螈大作战",
+      "目标文件夹名称": "[The Cheat Script]《AK蝾螈大作战》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1846",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "ATLYSS",
+      "当前文件夹名称": "[The Cheat Script]《ATLYSS》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1847",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "ATOM RPG Trudograd",
+      "当前文件夹名称": "[The Cheat Script]《核爆RPG特鲁多格勒》修改器",
+      "可靠中文名": "核爆RPG特鲁多格勒",
+      "目标文件夹名称": "[The Cheat Script]《核爆RPG特鲁多格勒》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1851",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Ace Combat 7",
+      "当前文件夹名称": "[The Cheat Script]《Ace Combat 7》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1852",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Across The Obelisk",
+      "当前文件夹名称": "[The Cheat Script]《Across The Obelisk》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1854",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Active DBG Brave's Rage",
+      "当前文件夹名称": "[The Cheat Script]《勇者赶时间 Brave's Rage》修改器",
+      "可靠中文名": "勇者赶时间 Brave's Rage",
+      "目标文件夹名称": "[The Cheat Script]《勇者赶时间 Brave's Rage》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1865",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Against The Storm",
+      "当前文件夹名称": "[The Cheat Script]《Against The Storm》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1866",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Age of Darkness Final Stand",
+      "当前文件夹名称": "[The Cheat Script]《Age of Darkness Final Stand》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1874",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Airship Kingdoms Adrift",
+      "当前文件夹名称": "[The Cheat Script]《Airship Kingdoms Adrift》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1877",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Ale Abbey Monastery Brewery Tycoon",
+      "当前文件夹名称": "[The Cheat Script]《Ale Abbey Monastery Brewery Tycoon》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1880",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Alex Kidd in Miracle World DX",
+      "当前文件夹名称": "[The Cheat Script]《阿历克斯小子奇幻世界大冒险DX》修改器",
+      "可靠中文名": "阿历克斯小子奇幻世界大冒险DX",
+      "目标文件夹名称": "[The Cheat Script]《阿历克斯小子奇幻世界大冒险DX》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1882",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Aliens Dark Descent",
+      "当前文件夹名称": "[The Cheat Script]《Aliens Dark Descent》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1885",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "All in Abyss Judge The Fake",
+      "当前文件夹名称": "[The Cheat Script]《All in Abyss Judge The Fake》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1892",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "American Fugitive State of Emergency",
+      "当前文件夹名称": "[The Cheat Script]《American Fugitive State of Emergency》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1897",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Android Hunter A",
+      "当前文件夹名称": "[The Cheat Script]《安卓猎人A》修改器",
+      "可靠中文名": "安卓猎人A",
+      "目标文件夹名称": "[The Cheat Script]《安卓猎人A》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1905",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Another Crabs Treasure",
+      "当前文件夹名称": "[The Cheat Script]《Another Crabs Treasure》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1924",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Aska",
+      "当前文件夹名称": "[The Cheat Script]《Aska》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1928",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Asterix & Obelix XXL 2",
+      "当前文件夹名称": "[The Cheat Script]《Asterix 和 Obelix XXL 2》修改器",
+      "可靠中文名": "Asterix 和 Obelix XXL 2",
+      "目标文件夹名称": "[The Cheat Script]《Asterix 和 Obelix XXL 2》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1930",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Astlibra Revision",
+      "当前文件夹名称": "[The Cheat Script]《Astlibra Revision》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1935",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Astronomics",
+      "当前文件夹名称": "[The Cheat Script]《Astronomics》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1938",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Atelier Resleriana The Red Alchemist & The White Guardian",
+      "当前文件夹名称": "[The Cheat Script]《Atelier Resleriana The Red Alchemist & The White Guardian》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1939",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Atelier Rorona",
+      "当前文件夹名称": "[The Cheat Script]《萝乐娜的炼金工房 ～亚兰德之炼金术士～ DX》修改器",
+      "可靠中文名": "萝乐娜的炼金工房 ～亚兰德之炼金术士～ DX",
+      "目标文件夹名称": "[The Cheat Script]《萝乐娜的炼金工房 ～亚兰德之炼金术士～ DX》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1942",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Atelier Ryza Ever Darkness & the Secret Hideout",
+      "当前文件夹名称": "[The Cheat Script]《Atelier Ryza Ever Darkness & the Secret Hideout》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1943",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Atelier Yumia The Alchemist of Memories & the Envisioned Land",
+      "当前文件夹名称": "[The Cheat Script]《Atelier Yumia The Alchemist of Memories & the Envisioned Land》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1950",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Awaken: Astral Blade",
+      "当前文件夹名称": "[The Cheat Script]《Awaken_ Astral Blade》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1953",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Azur Lane Crosswave",
+      "当前文件夹名称": "[The Cheat Script]《Azur Lane Crosswave》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1957",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Azure Striker Gunvolt 2",
+      "当前文件夹名称": "[The Cheat Script]《苍穹雷霆Gunvolt2》修改器",
+      "可靠中文名": "苍穹雷霆Gunvolt2",
+      "目标文件夹名称": "[The Cheat Script]《苍穹雷霆Gunvolt2》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1958",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Azure Striker Gunvolt 3",
+      "当前文件夹名称": "[The Cheat Script]《苍蓝雷霆Gunvolt 3 锁环》修改器",
+      "可靠中文名": "苍蓝雷霆Gunvolt 3 锁环",
+      "目标文件夹名称": "[The Cheat Script]《苍蓝雷霆Gunvolt 3 锁环》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1961",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "BIOMORPH",
+      "当前文件夹名称": "[The Cheat Script]《化形战士 BIOMORPH》修改器",
+      "可靠中文名": "化形战士 BIOMORPH",
+      "目标文件夹名称": "[The Cheat Script]《化形战士 BIOMORPH》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "1973",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Bang-On Balls Chronicles",
+      "当前文件夹名称": "[The Cheat Script]《Bang-On Balls Chronicles》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1975",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Banner Of The Maid",
+      "当前文件夹名称": "[The Cheat Script]《Banner Of The Maid》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "1977",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Banners of Ruin",
+      "当前文件夹名称": "[The Cheat Script]《Banners of Ruin》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2000",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Big Ambition",
+      "当前文件夹名称": "[The Cheat Script]《Big Ambition》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2006",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Black Clover Quartet Knights",
+      "当前文件夹名称": "[The Cheat Script]《Black Clover Quartet Knights》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2015",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Blaster Master Zero",
+      "当前文件夹名称": "[The Cheat Script]《超惑星战记ZERO》修改器",
+      "可靠中文名": "超惑星战记ZERO",
+      "目标文件夹名称": "[The Cheat Script]《超惑星战记ZERO》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2016",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Blaster Master Zero 2",
+      "当前文件夹名称": "[The Cheat Script]《超惑星战记ZERO2》修改器",
+      "可靠中文名": "超惑星战记ZERO2",
+      "目标文件夹名称": "[The Cheat Script]《超惑星战记ZERO2》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2017",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Blaster Master Zero 3",
+      "当前文件夹名称": "[The Cheat Script]《超惑星战记ZERO3》修改器",
+      "可靠中文名": "超惑星战记ZERO3",
+      "目标文件夹名称": "[The Cheat Script]《超惑星战记ZERO3》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2031",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Bloomtown A Different Story",
+      "当前文件夹名称": "[The Cheat Script]《Bloomtown A Different Story》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2034",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Bo: Path of the Teal Lotus",
+      "当前文件夹名称": "[The Cheat Script]《Bo_ Path of the Teal Lotus》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2039",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Border Town",
+      "当前文件夹名称": "[The Cheat Script]《拾光物语 Border Town》修改器",
+      "可靠中文名": "拾光物语 Border Town",
+      "目标文件夹名称": "[The Cheat Script]《拾光物语 Border Town》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2040",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Bossgard",
+      "当前文件夹名称": "[The Cheat Script]《BOSS 之战》修改器",
+      "可靠中文名": "BOSS 之战",
+      "目标文件夹名称": "[The Cheat Script]《BOSS 之战》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2057",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "C.A.R.D.S. RPG The Misty Battlefield",
+      "当前文件夹名称": "[The Cheat Script]《雾隐战记 C.A.R.D.S. RPG》修改器",
+      "可靠中文名": "雾隐战记 C.A.R.D.S. RPG",
+      "目标文件夹名称": "[The Cheat Script]《雾隐战记 C.A.R.D.S. RPG》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2058",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "COGEN Sword of Rewind",
+      "当前文件夹名称": "[The Cheat Script]《COGEN_ 大凤羽空与刻之剑》修改器",
+      "可靠中文名": "COGEN: 大凤羽空与刻之剑",
+      "目标文件夹名称": "[The Cheat Script]《COGEN_ 大凤羽空与刻之剑》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2059",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "CONSTANCE",
+      "当前文件夹名称": "[The Cheat Script]《CONSTANCE》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2066",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Cafemart Simulator",
+      "当前文件夹名称": "[The Cheat Script]《Cafemart Simulator》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "Cafemart Simulator"
+    },
+    {
+      "序号": "2076",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Cardfight Vanguard Dear Days",
+      "当前文件夹名称": "[The Cheat Script]《Cardfight Vanguard Dear Days》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2077",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Cardfight!! Vanguard Dear Days 2",
+      "当前文件夹名称": "[The Cheat Script]《Cardfight!! Vanguard Dear Days 2》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2084",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Cat Quest II",
+      "当前文件夹名称": "[The Cheat Script]《Cat Quest II》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2094",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Chernobylite 2 Exclusion Zone",
+      "当前文件夹名称": "[The Cheat Script]《Chernobylite 2 Exclusion Zone》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2100",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Chronicon",
+      "当前文件夹名称": "[The Cheat Script]《Chronicon》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2110",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Classified France '44",
+      "当前文件夹名称": "[The Cheat Script]《Classified France '44》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2115",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Clover Pit",
+      "当前文件夹名称": "[The Cheat Script]《Clover Pit》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2119",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Coin Pusher Casino",
+      "当前文件夹名称": "[The Cheat Script]《Coin Pusher Casino》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2121",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Conan Chop Chop",
+      "当前文件夹名称": "[The Cheat Script]《柯南Chop Chop》修改器",
+      "可靠中文名": "柯南Chop Chop",
+      "目标文件夹名称": "[The Cheat Script]《柯南Chop Chop》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2122",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Contra Operation Galuga",
+      "当前文件夹名称": "[The Cheat Script]《Contra Operation Galuga》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2129",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Corner Kitchen Fast Food Simulator",
+      "当前文件夹名称": "[The Cheat Script]《Corner Kitchen Fast Food Simulator》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2131",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Cosmoteer Starship Architect and Commander",
+      "当前文件夹名称": "[The Cheat Script]《Cosmoteer_ 星舰设计师》修改器",
+      "可靠中文名": "Cosmoteer: 星舰设计师",
+      "目标文件夹名称": "[The Cheat Script]《Cosmoteer_ 星舰设计师》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2132",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "CounterAttack",
+      "当前文件夹名称": "[The Cheat Script]《CounterAttack_ Uprising》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "CounterAttack: Uprising"
+    },
+    {
+      "序号": "2136",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Cozy Keep",
+      "当前文件夹名称": "[The Cheat Script]《Cozy Keep》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2145",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Cronos The New Dawn",
+      "当前文件夹名称": "[The Cheat Script]《Cronos The New Dawn》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2157",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Cult Of The Lamb",
+      "当前文件夹名称": "[The Cheat Script]《Cult Of The Lamb》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2168",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "DRAGON QUEST BUILDERS",
+      "当前文件夹名称": "[The Cheat Script]《DRAGON QUEST BUILDERS》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2171",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "DYNASTY WARRIORS 7 Xtreme Legends Definitive Edition",
+      "当前文件夹名称": "[The Cheat Script]《真三国无双6 with 猛将传 DX》修改器",
+      "可靠中文名": "真三国无双6 with 猛将传 DX",
+      "目标文件夹名称": "[The Cheat Script]《真三国无双6 with 猛将传 DX》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2172",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "DYNASTY WARRIORS ORIGINS",
+      "当前文件夹名称": "[The Cheat Script]《DYNASTY WARRIORS ORIGINS》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2184",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Dave The Diver",
+      "当前文件夹名称": "[The Cheat Script]《Dave The Diver》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2189",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Dead in Vinland",
+      "当前文件夹名称": "[The Cheat Script]《Dead in Vinland》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2191",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Deadly Days Roadtrip",
+      "当前文件夹名称": "[The Cheat Script]《Deadly Days Roadtrip》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2193",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Deadzone Rogue",
+      "当前文件夹名称": "[The Cheat Script]《死域Rogue》修改器",
+      "可靠中文名": "死域Rogue",
+      "目标文件夹名称": "[The Cheat Script]《死域Rogue》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2202",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Deep Rock Galactic Survivor",
+      "当前文件夹名称": "[The Cheat Script]《Deep Rock Galactic Survivor》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2206",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Defenders Quest 2",
+      "当前文件夹名称": "[The Cheat Script]《Defenders Quest 2》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2210",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Demeo PC Edition",
+      "当前文件夹名称": "[The Cheat Script]《德米欧PC版》修改器",
+      "可靠中文名": "德米欧PC版",
+      "目标文件夹名称": "[The Cheat Script]《德米欧PC版》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2212",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Denizen",
+      "当前文件夹名称": "[The Cheat Script]《Denizen》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2215",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Despotism 3k",
+      "当前文件夹名称": "[The Cheat Script]《3k专制》修改器",
+      "可靠中文名": "3k专制",
+      "目标文件夹名称": "[The Cheat Script]《3k专制》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2218",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Destroy All Humans! 2 - Reprobed",
+      "当前文件夹名称": "[The Cheat Script]《毁灭全人类2：Reprobed》修改器",
+      "可靠中文名": "毁灭全人类2：Reprobed",
+      "目标文件夹名称": "[The Cheat Script]《毁灭全人类2：Reprobed》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2222",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Dice & Fold",
+      "当前文件夹名称": "[The Cheat Script]《Dice & Fold》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2230",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Digimon Story Cyber Sleuth Complete Edition",
+      "当前文件夹名称": "[The Cheat Script]《Digimon Story Cyber Sleuth Complete Edition》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2232",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Digimon World Next Order",
+      "当前文件夹名称": "[The Cheat Script]《数码宝贝世界：Next Order》修改器",
+      "可靠中文名": "数码宝贝世界：Next Order",
+      "目标文件夹名称": "[The Cheat Script]《数码宝贝世界：Next Order》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2242",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Disgaea 7 Vows of the Virtueless",
+      "当前文件夹名称": "[The Cheat Script]《魔界战记DISGAEA 7》修改器",
+      "可靠中文名": "魔界战记DISGAEA 7",
+      "目标文件夹名称": "[The Cheat Script]《魔界战记DISGAEA 7》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2249",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Dokyusei Bangin' Summer",
+      "当前文件夹名称": "[The Cheat Script]《Dokyusei Bangin' Summer》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2251",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Doom The Dark Ages",
+      "当前文件夹名称": "[The Cheat Script]《Doom The Dark Ages》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2252",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Door Kickers - Action Squad",
+      "当前文件夹名称": "[The Cheat Script]《Door Kickers - Action Squad》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2253",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Door Kickers 2 Task Force North",
+      "当前文件夹名称": "[The Cheat Script]《Door Kickers 2 Task Force North》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2254",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Doraemon Story of Seasons",
+      "当前文件夹名称": "[The Cheat Script]《Doraemon Story of Seasons》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2255",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Doraemon Story of Seasons Friends of the Great Kingdom",
+      "当前文件夹名称": "[The Cheat Script]《哆啦A梦牧场物语自然王国与和乐家人》修改器",
+      "可靠中文名": "哆啦A梦牧场物语自然王国与和乐家人",
+      "目标文件夹名称": "[The Cheat Script]《哆啦A梦牧场物语自然王国与和乐家人》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2257",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Dotage",
+      "当前文件夹名称": "[The Cheat Script]《点老救世记 - dotAGE》修改器",
+      "可靠中文名": "点老救世记 - dotAGE",
+      "目标文件夹名称": "[The Cheat Script]《点老救世记 - dotAGE》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2264",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "DragonLoop",
+      "当前文件夹名称": "[The Cheat Script]《衔尾：龙之铃 DragonLoop》修改器",
+      "可靠中文名": "衔尾：龙之铃 DragonLoop",
+      "目标文件夹名称": "[The Cheat Script]《衔尾：龙之铃 DragonLoop》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2273",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Dune Crawl",
+      "当前文件夹名称": "[The Cheat Script]《Dune Crawl》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2274",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Dune Spice Wars",
+      "当前文件夹名称": "[The Cheat Script]《Dune Spice Wars》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2291",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Dying Light The Beast",
+      "当前文件夹名称": "[The Cheat Script]《Dying Light The Beast》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2293",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "EARTH DEFENSE FORCE 5",
+      "当前文件夹名称": "[The Cheat Script]《EARTH DEFENSE FORCE 5》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2295",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "ELDEN RING NIGHTREIGN",
+      "当前文件夹名称": "[The Cheat Script]《ELDEN RING NIGHTREIGN》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2297",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "ENDER LILIES: Quietus of the Knights",
+      "当前文件夹名称": "[The Cheat Script]《ENDER LILIES_ Quietus of the Knights》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2298",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "ENDER MAGNOLIA Bloom in the Mist",
+      "当前文件夹名称": "[The Cheat Script]《ENDER MAGNOLIA Bloom in the Mist》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2300",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "East Trade Tycoon Inheritance",
+      "当前文件夹名称": "[The Cheat Script]《East Trade Tycoon Inheritance》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2302",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Echo Point Nova",
+      "当前文件夹名称": "[The Cheat Script]《Echo Point Nova》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2304",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Edens Zero",
+      "当前文件夹名称": "[The Cheat Script]《Edens Zero》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2306",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Eiyuden Chronicle Hundred Heroes",
+      "当前文件夹名称": "[The Cheat Script]《Eiyuden Chronicle Hundred Heroes》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2308",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Eiyuu Senki Gold",
+      "当前文件夹名称": "[The Cheat Script]《Eiyuu Senki Gold》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2315",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Elin",
+      "当前文件夹名称": "[The Cheat Script]《Elin》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "Elin"
+    },
+    {
+      "序号": "2322",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Escape Dungeon",
+      "当前文件夹名称": "[The Cheat Script]《Escape Dungeon》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2324",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Escape From Duckov",
+      "当前文件夹名称": "[The Cheat Script]《Escape From Duckov》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2325",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Esport Godfather",
+      "当前文件夹名称": "[The Cheat Script]《Esport Godfather》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2330",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Etrian Odyssey 2 HD",
+      "当前文件夹名称": "[The Cheat Script]《世界树迷宫2 HD》修改器",
+      "可靠中文名": "世界树迷宫2 HD",
+      "目标文件夹名称": "[The Cheat Script]《世界树迷宫2 HD》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2331",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Etrian Odyssey 3 HD",
+      "当前文件夹名称": "[The Cheat Script]《世界树迷宫3 HD》修改器",
+      "可靠中文名": "世界树迷宫3 HD",
+      "目标文件夹名称": "[The Cheat Script]《世界树迷宫3 HD》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2332",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Etrian Odyssey HD",
+      "当前文件夹名称": "[The Cheat Script]《世界树的迷宫 HD》修改器",
+      "可靠中文名": "世界树的迷宫 HD",
+      "目标文件夹名称": "[The Cheat Script]《世界树的迷宫 HD》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2343",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "F.I.S.T Forged In Shadow Torch",
+      "当前文件夹名称": "[The Cheat Script]《F.I.S.T Forged In Shadow Torch》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2346",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "FANTASY LIFE i The Girl Who Steals Time",
+      "当前文件夹名称": "[The Cheat Script]《FANTASY LIFE i The Girl Who Steals Time》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2348",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "FBC Firebreak",
+      "当前文件夹名称": "[The Cheat Script]《FBC防火线》修改器",
+      "可靠中文名": "FBC防火线",
+      "目标文件夹名称": "[The Cheat Script]《FBC防火线》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2350",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "FINAL FANTASY XVI",
+      "当前文件夹名称": "[The Cheat Script]《FINAL FANTASY XVI》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2354",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "FRONT MISSION 1st Remake",
+      "当前文件夹名称": "[The Cheat Script]《前线任务1st：重制版》修改器",
+      "可靠中文名": "前线任务1st：重制版",
+      "目标文件夹名称": "[The Cheat Script]《前线任务1st：重制版》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2355",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "FUBUKI ~zero in on Holoearth~ HOLOLIVE ALTERNATIVE",
+      "当前文件夹名称": "[The Cheat Script]《FUBUKI ~zero in on Holoearth~ HOLOLIVE ALTERNATIVE》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2366",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Farm Together",
+      "当前文件夹名称": "[The Cheat Script]《Farm Together》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2370",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Farstorm",
+      "当前文件夹名称": "[The Cheat Script]《Farstorm》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2373",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Fate EXTELLA LINK",
+      "当前文件夹名称": "[The Cheat Script]《Fate EXTELLA LINK》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2374",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Fate/Samurai Remnant",
+      "当前文件夹名称": "[The Cheat Script]《Fate_Samurai Remnant》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "Fate/Samurai Remnant"
+    },
+    {
+      "序号": "2377",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Final Fantasy XII The Zodiac Age",
+      "当前文件夹名称": "[The Cheat Script]《Final Fantasy XII The Zodiac Age》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2381",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Flintlock The Siege of Dawn",
+      "当前文件夹名称": "[The Cheat Script]《Flintlock The Siege of Dawn》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2385",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Fly Knight",
+      "当前文件夹名称": "[The Cheat Script]《Fly Knight》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2402",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "G WARRIOR",
+      "当前文件夹名称": "[The Cheat Script]《惑星战士G》修改器",
+      "可靠中文名": "惑星战士G",
+      "目标文件夹名称": "[The Cheat Script]《惑星战士G》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2407",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Gacha Capsule Shop Simulator Akihabara",
+      "当前文件夹名称": "[The Cheat Script]《Gacha Capsule Shop Simulator Akihabara》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2409",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Gal Guardians Servants of the Dark",
+      "当前文件夹名称": "[The Cheat Script]《Gal Guardians Servants of the Dark》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2412",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Gamble With Your Friends",
+      "当前文件夹名称": "[The Cheat Script]《Gamble With Your Friends》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2414",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Gamedec",
+      "当前文件夹名称": "[The Cheat Script]《Gamedec》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2420",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Garrison Archangel",
+      "当前文件夹名称": "[The Cheat Script]《Garrison Archangel》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2431",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Ghostwire Tokyo",
+      "当前文件夹名称": "[The Cheat Script]《Ghostwire Tokyo》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2435",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Go-Go Town!",
+      "当前文件夹名称": "[The Cheat Script]《Go-Go 镇！》修改器",
+      "可靠中文名": "Go-Go 镇！",
+      "目标文件夹名称": "[The Cheat Script]《Go-Go 镇！》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2438",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Goblin Vyke The Thief Tycoon",
+      "当前文件夹名称": "[The Cheat Script]《Goblin Vyke The Thief Tycoon》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2447",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Granblue Fantasy Relink",
+      "当前文件夹名称": "[The Cheat Script]《Granblue Fantasy Relink》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2453",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Grimshire",
+      "当前文件夹名称": "[The Cheat Script]《Grimshire》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2461",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Gundam Breaker 4",
+      "当前文件夹名称": "[The Cheat Script]《Gundam Breaker 4》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2462",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Guns Gore and Cannoli 2",
+      "当前文件夹名称": "[The Cheat Script]《Guns Gore and Cannoli 2》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2469",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Hades: Battle Out of Hell",
+      "当前文件夹名称": "[The Cheat Script]《Hades_ Battle Out of Hell》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2479",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Have A Nice Death",
+      "当前文件夹名称": "[The Cheat Script]《Have A Nice Death》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2481",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Havendock",
+      "当前文件夹名称": "[The Cheat Script]《海港物语 Havendock》修改器",
+      "可靠中文名": "海港物语 Havendock",
+      "目标文件夹名称": "[The Cheat Script]《海港物语 Havendock》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2486",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Hell Maiden",
+      "当前文件夹名称": "[The Cheat Script]《Hell Maiden》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2487",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "HellSlave",
+      "当前文件夹名称": "[The Cheat Script]《HellSlave》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2497",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Heroes of Might and Magic Olden Era",
+      "当前文件夹名称": "[The Cheat Script]《Heroes of Might and Magic Olden Era》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2498",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Heroine Anthem Zero 2 Scalescars Oath",
+      "当前文件夹名称": "[The Cheat Script]《圣女之歌ZERO 2：鳞痕誓约》修改器",
+      "可靠中文名": "圣女之歌ZERO 2：鳞痕誓约",
+      "目标文件夹名称": "[The Cheat Script]《圣女之歌ZERO 2：鳞痕誓约》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2505",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Hollow Knight Silksong",
+      "当前文件夹名称": "[The Cheat Script]《Hollow Knight Silksong》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2507",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "HoloParade",
+      "当前文件夹名称": "[The Cheat Script]《Holo 大游行》修改器",
+      "可靠中文名": "Holo 大游行",
+      "目标文件夹名称": "[The Cheat Script]《Holo 大游行》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2517",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "HumanitZ",
+      "当前文件夹名称": "[The Cheat Script]《人道Z》修改器",
+      "可靠中文名": "人道Z",
+      "目标文件夹名称": "[The Cheat Script]《人道Z》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2522",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "HunterX",
+      "当前文件夹名称": "[The Cheat Script]《猎人 X》修改器",
+      "可靠中文名": "猎人 X",
+      "目标文件夹名称": "[The Cheat Script]《猎人 X》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2526",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "I Am Legion Stand Survivors",
+      "当前文件夹名称": "[The Cheat Script]《I Am Legion Stand Survivors》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2529",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "I Dracula Genesis",
+      "当前文件夹名称": "[The Cheat Script]《I Dracula Genesis》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2531",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "ICBM Escalation",
+      "当前文件夹名称": "[The Cheat Script]《ICBM Escalation》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2532",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "IDUN",
+      "当前文件夹名称": "[The Cheat Script]《IDUN - 阵线推进官》修改器",
+      "可靠中文名": "IDUN - 阵线推进官",
+      "目标文件夹名称": "[The Cheat Script]《IDUN - 阵线推进官》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2534",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "INZOI",
+      "当前文件夹名称": "[The Cheat Script]《INZOI》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2541",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Imperator Rome",
+      "当前文件夹名称": "[The Cheat Script]《Imperator Rome》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2544",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Incursion Red River",
+      "当前文件夹名称": "[The Cheat Script]《Incursion Red River》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2547",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Industries of Titan Darkness Falls",
+      "当前文件夹名称": "[The Cheat Script]《Industries of Titan Darkness Falls》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2559",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Into The Dead Our Darkest Days",
+      "当前文件夹名称": "[The Cheat Script]《Into The Dead Our Darkest Days》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2560",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Iratus Lord of the Dead",
+      "当前文件夹名称": "[The Cheat Script]《Iratus Lord of the Dead》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2567",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Ixion",
+      "当前文件夹名称": "[The Cheat Script]《Ixion》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2573",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "John Wick Hex",
+      "当前文件夹名称": "[The Cheat Script]《疾速追杀Hex》修改器",
+      "可靠中文名": "疾速追杀Hex",
+      "目标文件夹名称": "[The Cheat Script]《疾速追杀Hex》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2574",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Jotunnslayer Hordes of Hel",
+      "当前文件夹名称": "[The Cheat Script]《Jotunnslayer Hordes of Hel》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2590",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Kao the Kangaroo Round 2",
+      "当前文件夹名称": "[The Cheat Script]《Kao the Kangaroo Round 2》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2599",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Keep on Mining! - Worlds",
+      "当前文件夹名称": "[The Cheat Script]《Keep on Mining! - Worlds》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2619",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Knights In Tight Spaces",
+      "当前文件夹名称": "[The Cheat Script]《Knights In Tight Spaces》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2622",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Kofi Quest:",
+      "当前文件夹名称": "[The Cheat Script]《Kofi Quest_》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2625",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Koumajou Remilia Scarlet Symphony",
+      "当前文件夹名称": "[The Cheat Script]《红魔城传说：血色交响曲HD》修改器",
+      "可靠中文名": "红魔城传说：血色交响曲HD",
+      "目标文件夹名称": "[The Cheat Script]《红魔城传说：血色交响曲HD》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2626",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Krzyzacy The Knights of the Cross",
+      "当前文件夹名称": "[The Cheat Script]《Krzyzacy The Knights of the Cross》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2627",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "KuloNiku Bowl Up!",
+      "当前文件夹名称": "[The Cheat Script]《KuloNiku Bowl Up!》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2630",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "LIBLADE",
+      "当前文件夹名称": "[The Cheat Script]《LIBLADE》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2635",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Labyrinth of Touhou Tri",
+      "当前文件夹名称": "[The Cheat Script]《东方迷宫 Tri：梦幻少女与神秘宝珠》修改器",
+      "可靠中文名": "东方迷宫 Tri：梦幻少女与神秘宝珠",
+      "目标文件夹名称": "[The Cheat Script]《东方迷宫 Tri：梦幻少女与神秘宝珠》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2640",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Langrisser I And II",
+      "当前文件夹名称": "[The Cheat Script]《梦幻模拟战 I & II》修改器",
+      "可靠中文名": "梦幻模拟战 I & II",
+      "目标文件夹名称": "[The Cheat Script]《梦幻模拟战 I & II》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2645",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Leaf it Alone",
+      "当前文件夹名称": "[The Cheat Script]《Leaf it Alone》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "Leaf it Alone"
+    },
+    {
+      "序号": "2654",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Lethal RPG War",
+      "当前文件夹名称": "[The Cheat Script]《断魂RPG：战争》修改器",
+      "可靠中文名": "断魂RPG：战争",
+      "目标文件夹名称": "[The Cheat Script]《断魂RPG：战争》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2662",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Little Noah: Scion of Paradise",
+      "当前文件夹名称": "[The Cheat Script]《Little Noah_ Scion of Paradise》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2668",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Locomoto",
+      "当前文件夹名称": "[The Cheat Script]《Locomoto》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2670",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Loop Queen Escape Dungeon 3",
+      "当前文件夹名称": "[The Cheat Script]《Loop Queen Escape Dungeon 3》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2671",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Loop8 Summer of Gods",
+      "当前文件夹名称": "[The Cheat Script]《LOOP8 降神》修改器",
+      "可靠中文名": "LOOP8 降神",
+      "目标文件夹名称": "[The Cheat Script]《LOOP8 降神》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2676",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Loria",
+      "当前文件夹名称": "[The Cheat Script]《Loria》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2680",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Lost Eidolons Veil of the Witch",
+      "当前文件夹名称": "[The Cheat Script]《Lost Eidolons Veil of the Witch》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2686",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Lost in Random The Eternal Die",
+      "当前文件夹名称": "[The Cheat Script]《Lost in Random The Eternal Die》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2690",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Lovelorn Sanatorium 3",
+      "当前文件夹名称": "[The Cheat Script]《Lovelorn Sanatorium 3》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2692",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Lullaby Days",
+      "当前文件夹名称": "[The Cheat Script]《Lullaby days》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "Lullaby days"
+    },
+    {
+      "序号": "2698",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "MEGA MAN X DiVE Offline",
+      "当前文件夹名称": "[The Cheat Script]《洛克人 X DiVE 离线版》修改器",
+      "可靠中文名": "洛克人 X DiVE 离线版",
+      "目标文件夹名称": "[The Cheat Script]《洛克人 X DiVE 离线版》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2699",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "MEGATON MUSASHI W: WIRED",
+      "当前文件夹名称": "[The Cheat Script]《百万吨级武藏W：WIRED》修改器",
+      "可靠中文名": "百万吨级武藏W：WIRED",
+      "目标文件夹名称": "[The Cheat Script]《百万吨级武藏W：WIRED》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2704",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "MOBILE SUIT GUNDAM SEED BATTLE DESTINY REMASTERED",
+      "当前文件夹名称": "[The Cheat Script]《机动战士 GUNDAM SEED 激斗命运 复刻版》修改器",
+      "可靠中文名": "机动战士 GUNDAM SEED 激斗命运 复刻版",
+      "目标文件夹名称": "[The Cheat Script]《机动战士 GUNDAM SEED 激斗命运 复刻版》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2715",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Magicbook AutoBattler Contract",
+      "当前文件夹名称": "[The Cheat Script]《Magicbook AutoBattler Contract》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2721",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Make Your Kingdom City builder",
+      "当前文件夹名称": "[The Cheat Script]《Make Your Kingdom City builder》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2724",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Mandragora Whispers of the Witch Tree",
+      "当前文件夹名称": "[The Cheat Script]《Mandragora Whispers of the Witch Tree》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2725",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Maniac",
+      "当前文件夹名称": "[The Cheat Script]《Maniac》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2732",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Mars or Die",
+      "当前文件夹名称": "[The Cheat Script]《Mars or Die》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2734",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Marvel's Spider-Man Miles Morales",
+      "当前文件夹名称": "[The Cheat Script]《Marvel's Spider-Man Miles Morales》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2742",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Mechs V Kaijus",
+      "当前文件夹名称": "[The Cheat Script]《机甲VS怪兽》修改器",
+      "可靠中文名": "机甲VS怪兽",
+      "目标文件夹名称": "[The Cheat Script]《机甲VS怪兽》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2743",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Medieval Crafter Blacksmith",
+      "当前文件夹名称": "[The Cheat Script]《Medieval Crafter Blacksmith》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2746",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Mega Man 11",
+      "当前文件夹名称": "[The Cheat Script]《Mega Man 11》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2747",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Mega Man X - Viral Nightmare",
+      "当前文件夹名称": "[The Cheat Script]《Mega Man X - Viral Nightmare》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2748",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Mega Man X Legacy Collection",
+      "当前文件夹名称": "[The Cheat Script]《洛克人X：遗产合集》修改器",
+      "可靠中文名": "洛克人X：遗产合集",
+      "目标文件夹名称": "[The Cheat Script]《洛克人X：遗产合集》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 2,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2749",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Mega Man X Legacy Collection 2",
+      "当前文件夹名称": "[The Cheat Script]《洛克人X：遗产合集2》修改器",
+      "可靠中文名": "洛克人X：遗产合集2",
+      "目标文件夹名称": "[The Cheat Script]《洛克人X：遗产合集2》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 2,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2750",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Mega Man Zero/ZX Legacy Collection",
+      "当前文件夹名称": "[The Cheat Script]《洛克人 ZERO_ZX 遗产合集》修改器",
+      "可靠中文名": "洛克人 ZERO/ZX 遗产合集",
+      "目标文件夹名称": "[The Cheat Script]《洛克人 ZERO_ZX 遗产合集》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2751",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Megadimension Neptunia VIIR",
+      "当前文件夹名称": "[The Cheat Script]《Megadimension Neptunia VIIR》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2769",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Mighty Gunvolt Burst",
+      "当前文件夹名称": "[The Cheat Script]《无敌闪电枪 Burst》修改器",
+      "可靠中文名": "无敌闪电枪 Burst",
+      "目标文件夹名称": "[The Cheat Script]《无敌闪电枪 Burst》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2776",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Mining Mechs",
+      "当前文件夹名称": "[The Cheat Script]《Mining Mechs》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "Mining Mechs"
+    },
+    {
+      "序号": "2780",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Mirror 2 Project X",
+      "当前文件夹名称": "[The Cheat Script]《魔镜2_ Project X》修改器",
+      "可靠中文名": "魔镜2: Project X",
+      "目标文件夹名称": "[The Cheat Script]《魔镜2_ Project X》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2785",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Modulus Factory Automation",
+      "当前文件夹名称": "[The Cheat Script]《Modulus Factory Automation》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2787",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Momodora Moonlit Farewell",
+      "当前文件夹名称": "[The Cheat Script]《Momodora Moonlit Farewell》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2788",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Monkey King Hero is Back",
+      "当前文件夹名称": "[The Cheat Script]《Monkey King Hero is Back》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2792",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Monster Crown Sin Eater",
+      "当前文件夹名称": "[The Cheat Script]《Monster Crown Sin Eater》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2794",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Monster Hunter World",
+      "当前文件夹名称": "[The Cheat Script]《Monster Hunter World》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2798",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Monsters Are Coming!",
+      "当前文件夹名称": "[The Cheat Script]《Monsters Are Coming!》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2811",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Mushoku Tensei Jobless Reincarnation Quest of Memories",
+      "当前文件夹名称": "[The Cheat Script]《无职转生Quest for Memories》修改器",
+      "可靠中文名": "无职转生Quest for Memories",
+      "目标文件夹名称": "[The Cheat Script]《无职转生Quest for Memories》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2817",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Mystery of Fortune 2 Refine",
+      "当前文件夹名称": "[The Cheat Script]《Mystery of Fortune 2 Refine》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2819",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "NBA 2K Playgrounds 2 All Star",
+      "当前文件夹名称": "[The Cheat Script]《NBA 2K Playgrounds 2 All Star》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2820",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "NEO The World Ends with You",
+      "当前文件夹名称": "[The Cheat Script]《NEO：美妙世界》修改器",
+      "可靠中文名": "NEO：美妙世界",
+      "目标文件夹名称": "[The Cheat Script]《NEO：美妙世界》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2823",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "NINJA GAIDEN 4",
+      "当前文件夹名称": "[The Cheat Script]《NINJA GAIDEN 4》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2825",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Natti",
+      "当前文件夹名称": "[The Cheat Script]《Natti》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2831",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Neptunia Sisters VS Sisters",
+      "当前文件夹名称": "[The Cheat Script]《超次元游戏海王星：SVS》修改器",
+      "可靠中文名": "超次元游戏海王星：SVS",
+      "目标文件夹名称": "[The Cheat Script]《超次元游戏海王星：SVS》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2832",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Neptunia Virtual Stars",
+      "当前文件夹名称": "[The Cheat Script]《VVV战机少女》修改器",
+      "可靠中文名": "VVV战机少女",
+      "目标文件夹名称": "[The Cheat Script]《VVV战机少女》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2858",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "No Plan B",
+      "当前文件夹名称": "[The Cheat Script]《没有B计划》修改器",
+      "可靠中文名": "没有B计划",
+      "目标文件夹名称": "[The Cheat Script]《没有B计划》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2859",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "No Rest For The Wicked",
+      "当前文件夹名称": "[The Cheat Script]《No Rest For The Wicked》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2860",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "No Slack Pets",
+      "当前文件夹名称": "[The Cheat Script]《No Slack Pets》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2870",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "NordHold",
+      "当前文件夹名称": "[The Cheat Script]《NordHold》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2875",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Nunholy",
+      "当前文件夹名称": "[The Cheat Script]《Nunholy》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "Nunholy"
+    },
+    {
+      "序号": "2876",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "OK K.O.! Let's Play Heroes",
+      "当前文件夹名称": "[The Cheat Script]《OK K.O.! Let's Play Heroes》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2878",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "ORE",
+      "当前文件夹名称": "[The Cheat Script]《ORE》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2879",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "ORX",
+      "当前文件夹名称": "[The Cheat Script]《ORX 城堡之巅》修改器",
+      "可靠中文名": "ORX 城堡之巅",
+      "目标文件夹名称": "[The Cheat Script]《ORX 城堡之巅》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2896",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "One Piece Pirate Warriors 4",
+      "当前文件夹名称": "[The Cheat Script]《One Piece Pirate Warriors 4》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2897",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "One Piece World Seeker",
+      "当前文件夹名称": "[The Cheat Script]《One Piece World Seeker》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2899",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Onimusha Warlords",
+      "当前文件夹名称": "[The Cheat Script]《Onimusha Warlords》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2903",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Ore Factory Squad",
+      "当前文件夹名称": "[The Cheat Script]《Ore Factory Squad》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2917",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Overhaul",
+      "当前文件夹名称": "[The Cheat Script]《Overhaul》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2935",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Pathfinder Kingmaker",
+      "当前文件夹名称": "[The Cheat Script]《Pathfinder Kingmaker》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2944",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Persona 3 Reload",
+      "当前文件夹名称": "[The Cheat Script]《女神异闻录3：Reload》修改器",
+      "可靠中文名": "女神异闻录3：Reload",
+      "目标文件夹名称": "[The Cheat Script]《女神异闻录3：Reload》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 2,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2951",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Pet Shop Simulator",
+      "当前文件夹名称": "[The Cheat Script]《Pet Shop Simulator》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2961",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Plan B Terraform",
+      "当前文件夹名称": "[The Cheat Script]《B计划：启程拓殖》修改器",
+      "可靠中文名": "B计划：启程拓殖",
+      "目标文件夹名称": "[The Cheat Script]《B计划：启程拓殖》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2963",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Plants vs Zombies Replanted",
+      "当前文件夹名称": "[The Cheat Script]《Plants vs Zombies Replanted》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2964",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "PlateUp",
+      "当前文件夹名称": "[The Cheat Script]《PlateUp》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2980",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Prodeus",
+      "当前文件夹名称": "[The Cheat Script]《Prodeus》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2981",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Project AETHER: First Contact",
+      "当前文件夹名称": "[The Cheat Script]《AETHER 计划：第一次接触》修改器",
+      "可靠中文名": "AETHER 计划：第一次接触",
+      "目标文件夹名称": "[The Cheat Script]《AETHER 计划：第一次接触》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2985",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Project Mist",
+      "当前文件夹名称": "[The Cheat Script]《Project Mist》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2989",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Pronty: Fishy Adventure",
+      "当前文件夹名称": "[The Cheat Script]《Pronty_ Fishy Adventure》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2992",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Punch Club 2 Fast Forward",
+      "当前文件夹名称": "[The Cheat Script]《Punch Club 2 Fast Forward》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2994",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Quantum Protocol",
+      "当前文件夹名称": "[The Cheat Script]《Quantum Protocol》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2995",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Quasimorph",
+      "当前文件夹名称": "[The Cheat Script]《Quasimorph》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "Quasimorph"
+    },
+    {
+      "序号": "2997",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Quickie A Love Hotel Story",
+      "当前文件夹名称": "[The Cheat Script]《Quickie A Love Hotel Story》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "2998",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "R-Type Final 2",
+      "当前文件夹名称": "[The Cheat Script]《异形战机 FINAL 2》修改器",
+      "可靠中文名": "异形战机 FINAL 2",
+      "目标文件夹名称": "[The Cheat Script]《异形战机 FINAL 2》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "2999",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "R.I.P. Reincarnation Insurance Program",
+      "当前文件夹名称": "[The Cheat Script]《R.I.P. Reincarnation Insurance Program》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3000",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "RACCOIN Coin Pusher Roguelike",
+      "当前文件夹名称": "[The Cheat Script]《RACCOIN Coin Pusher Roguelike》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3001",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "RAD",
+      "当前文件夹名称": "[The Cheat Script]《RAD》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3002",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "RESONANCE OF FATE END OF ETERNITY 4K HD EDITION",
+      "当前文件夹名称": "[The Cheat Script]《永恒终焉4KHD版》修改器",
+      "可靠中文名": "永恒终焉4KHD版",
+      "目标文件夹名称": "[The Cheat Script]《永恒终焉4KHD版》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "3005",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "RWBY Arrowfell",
+      "当前文件夹名称": "[The Cheat Script]《RWBY Arrowfell》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3018",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Re:Legend",
+      "当前文件夹名称": "[The Cheat Script]《海岛牧歌 (Re_Legend)》修改器",
+      "可靠中文名": "海岛牧歌 (Re:Legend)",
+      "目标文件夹名称": "[The Cheat Script]《海岛牧歌 (Re_Legend)》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "3023",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Rebel Inc. Escalation",
+      "当前文件夹名称": "[The Cheat Script]《Rebel Inc. Escalation》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3040",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Retro Rewind Video Store Simulator",
+      "当前文件夹名称": "[The Cheat Script]《Retro Rewind Video Store Simulator》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3041",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Return from Core",
+      "当前文件夹名称": "[The Cheat Script]《Return from Core》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3049",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Rise of the Triad Ludicrous Edition",
+      "当前文件夹名称": "[The Cheat Script]《Rise of the Triad Ludicrous Edition》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3059",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "RoboCop Rogue City",
+      "当前文件夹名称": "[The Cheat Script]《RoboCop Rogue City》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3060",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Robolife-Days with Aino",
+      "当前文件夹名称": "[The Cheat Script]《AI爱诺-机娘育成方程式》修改器",
+      "可靠中文名": "AI爱诺-机娘育成方程式",
+      "目标文件夹名称": "[The Cheat Script]《AI爱诺-机娘育成方程式》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "3061",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Robolife2 - Nova Duty",
+      "当前文件夹名称": "[The Cheat Script]《AI诺娃-机娘育成方程式2》修改器",
+      "可靠中文名": "AI诺娃-机娘育成方程式2",
+      "目标文件夹名称": "[The Cheat Script]《AI诺娃-机娘育成方程式2》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "3064",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Rogue Genesia",
+      "当前文件夹名称": "[The Cheat Script]《Rogue Genesia》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3076",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Ruined King A League of Legends Story",
+      "当前文件夹名称": "[The Cheat Script]《Ruined King A League of Legends Story》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3082",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Rune Factory Guardians of Azuma",
+      "当前文件夹名称": "[The Cheat Script]《Rune Factory Guardians of Azuma》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3090",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "SAMURAI Survivor Undefeated Blade",
+      "当前文件夹名称": "[The Cheat Script]《SAMURAI Survivor Undefeated Blade》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3091",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "SD GUNDAM BATTLE ALLIANCE",
+      "当前文件夹名称": "[The Cheat Script]《SD GUNDAM BATTLE ALLIANCE》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3094",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "STORY OF SEASONS A Wonderful Life",
+      "当前文件夹名称": "[The Cheat Script]《STORY OF SEASONS A Wonderful Life》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3095",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "STORY OF SEASONS Friends of Mineral Town",
+      "当前文件夹名称": "[The Cheat Script]《STORY OF SEASONS Friends of Mineral Town》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3096",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "STORY OF SEASONS Grand Bazaar",
+      "当前文件夹名称": "[The Cheat Script]《STORY OF SEASONS Grand Bazaar》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3097",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "STORY OF SEASONS Pioneers of Olive Town",
+      "当前文件夹名称": "[The Cheat Script]《STORY OF SEASONS Pioneers of Olive Town》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3099",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "SUPER BOMBERMAN",
+      "当前文件夹名称": "[The Cheat Script]《SUPER BOMBERMAN》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3100",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "SUPER ROBOT WARS V",
+      "当前文件夹名称": "[The Cheat Script]《SUPER ROBOT WARS V》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3101",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "SUPER ROBOT WARS X",
+      "当前文件夹名称": "[The Cheat Script]《SUPER ROBOT WARS X》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3102",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "SUPER ROBOT WARS Y",
+      "当前文件夹名称": "[The Cheat Script]《SUPER ROBOT WARS Y》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3103",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "SWINE HD Remaster",
+      "当前文件夹名称": "[The Cheat Script]《猪兔大战 HD 重制版》修改器",
+      "可靠中文名": "猪兔大战 HD 重制版",
+      "目标文件夹名称": "[The Cheat Script]《猪兔大战 HD 重制版》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "3104",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "SWORD ART ONLINE Alicization Lycoris",
+      "当前文件夹名称": "[The Cheat Script]《SWORD ART ONLINE Alicization Lycoris》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3121",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Samurai Warriors 4 DX",
+      "当前文件夹名称": "[The Cheat Script]《战国无双4 DX》修改器",
+      "可靠中文名": "战国无双4 DX",
+      "目标文件夹名称": "[The Cheat Script]《战国无双4 DX》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 2,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "3127",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Savant - Ascent REMIX",
+      "当前文件夹名称": "[The Cheat Script]《飞速电梯 REMIX》修改器",
+      "可靠中文名": "飞速电梯 REMIX",
+      "目标文件夹名称": "[The Cheat Script]《飞速电梯 REMIX》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "3129",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Scott Pilgrim EX",
+      "当前文件夹名称": "[The Cheat Script]《歪小子斯科特 EX》修改器",
+      "可靠中文名": "歪小子斯科特 EX",
+      "目标文件夹名称": "[The Cheat Script]《歪小子斯科特 EX》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "3138",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Sekiro Shadows Die Twice",
+      "当前文件夹名称": "[The Cheat Script]《Sekiro Shadows Die Twice》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3139",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Senran Kagura Burst Re:Newal",
+      "当前文件夹名称": "[The Cheat Script]《Senran Kagura Burst Re_Newal》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3140",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Senran Kagura Peach Beach Splash",
+      "当前文件夹名称": "[The Cheat Script]《Senran Kagura Peach Beach Splash》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3141",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Sentimental K",
+      "当前文件夹名称": "[The Cheat Script]《Sentimental K》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3149",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Shadow of the Ninja - Reborn",
+      "当前文件夹名称": "[The Cheat Script]《Shadow of the Ninja - Reborn》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3159",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Shardpunk Verminfall",
+      "当前文件夹名称": "[The Cheat Script]《Shardpunk Verminfall》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3170",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "SiNiSistar2",
+      "当前文件夹名称": "[The Cheat Script]《SiNiSistar2》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3174",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Silent Hill f",
+      "当前文件夹名称": "[The Cheat Script]《Silent Hill f》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3189",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Snezhinka Sentinel Girls2",
+      "当前文件夹名称": "[The Cheat Script]《救国少女之斯娜静歌_Sentinel Girls2》修改器",
+      "可靠中文名": "救国少女之斯娜静歌:Sentinel Girls2",
+      "目标文件夹名称": "[The Cheat Script]《救国少女之斯娜静歌_Sentinel Girls2》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "3196",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Songs Of Conquest",
+      "当前文件夹名称": "[The Cheat Script]《Songs Of Conquest》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3223",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "SpongeBob SquarePants Battle for Bikini Bottom Rehydrated",
+      "当前文件夹名称": "[The Cheat Script]《SpongeBob SquarePants Battle for Bikini Bottom Rehydrated》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3226",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Stacklands",
+      "当前文件夹名称": "[The Cheat Script]《Stacklands》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "Stacklands"
+    },
+    {
+      "序号": "3229",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Star Fire Eternal Cycle",
+      "当前文件夹名称": "[The Cheat Script]《Star Fire Eternal Cycle》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3237",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Starcom Unknown Space",
+      "当前文件夹名称": "[The Cheat Script]《Starcom Unknown Space》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3241",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Starship Troopers Terran Command",
+      "当前文件夹名称": "[The Cheat Script]《Starship Troopers Terran Command》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3249",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Stellar Settlers",
+      "当前文件夹名称": "[The Cheat Script]《Stellar Settlers》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3252",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Stickman Strikes Conquer Fantasy World",
+      "当前文件夹名称": "[The Cheat Script]《Stickman Strikes Conquer Fantasy World》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3260",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Struggle F.O",
+      "当前文件夹名称": "[The Cheat Script]《纷争落幕 Struggle F.O》修改器",
+      "可靠中文名": "纷争落幕 Struggle F.O",
+      "目标文件夹名称": "[The Cheat Script]《纷争落幕 Struggle F.O》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "3272",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Super Bomberman R",
+      "当前文件夹名称": "[The Cheat Script]《超级炸弹人R》修改器",
+      "可靠中文名": "超级炸弹人R",
+      "目标文件夹名称": "[The Cheat Script]《超级炸弹人R》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "3274",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Super Crush KO",
+      "当前文件夹名称": "[The Cheat Script]《超级碾压KO》修改器",
+      "可靠中文名": "超级碾压KO",
+      "目标文件夹名称": "[The Cheat Script]《超级碾压KO》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "3285",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Survival Fountain of Youth",
+      "当前文件夹名称": "[The Cheat Script]《Survival Fountain of Youth》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3297",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "TBH Task Bar Hero",
+      "当前文件夹名称": "[The Cheat Script]《TBH Task Bar Hero》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3299",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "TEVI",
+      "当前文件夹名称": "[The Cheat Script]《TEVI》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "TEVI"
+    },
+    {
+      "序号": "3305",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Tactics Ogre Reborn",
+      "当前文件夹名称": "[The Cheat Script]《Tactics Ogre Reborn》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3307",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Tails of Iron 2 Whiskers of Winter",
+      "当前文件夹名称": "[The Cheat Script]《Tails of Iron 2 Whiskers of Winter》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3310",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Tales Of Seikyu",
+      "当前文件夹名称": "[The Cheat Script]《Tales Of Seikyu》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3313",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Tales of Graces f Remastered",
+      "当前文件夹名称": "[The Cheat Script]《美德传奇fRemastered》修改器",
+      "可靠中文名": "美德传奇fRemastered",
+      "目标文件夹名称": "[The Cheat Script]《美德传奇fRemastered》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 3,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "3314",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Tales of Vesperia Definitive Edition",
+      "当前文件夹名称": "[The Cheat Script]《Tales of Vesperia Definitive Edition》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3315",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Tales of Xillia Remastered",
+      "当前文件夹名称": "[The Cheat Script]《无尽传奇 Remastered》修改器",
+      "可靠中文名": "无尽传奇 Remastered",
+      "目标文件夹名称": "[The Cheat Script]《无尽传奇 Remastered》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "3321",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Taur",
+      "当前文件夹名称": "[The Cheat Script]《Taur》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3325",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Taxi Life A City Driving Simulator",
+      "当前文件夹名称": "[The Cheat Script]《Taxi Life A City Driving Simulator》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3332",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Temtem Swarm",
+      "当前文件夹名称": "[The Cheat Script]《Temtem Swarm》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3333",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Terminator 2D NO FATE",
+      "当前文件夹名称": "[The Cheat Script]《Terminator 2D NO FATE》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3358",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "The First Berserker Khazan",
+      "当前文件夹名称": "[The Cheat Script]《The First Berserker Khazan》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3359",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "The Great Villainess Strategy of Lily",
+      "当前文件夹名称": "[The Cheat Script]《The Great Villainess Strategy of Lily》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3374",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "The Last Stand Aftermath",
+      "当前文件夹名称": "[The Cheat Script]《The Last Stand Aftermath》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3377",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "The Legend of Heroes Trails of Cold Steel II",
+      "当前文件夹名称": "[The Cheat Script]《The Legend of Heroes Trails of Cold Steel II》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3382",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "The Mageseeker A League of Legends Story",
+      "当前文件夹名称": "[The Cheat Script]《搜魔人：英雄联盟传奇TM》修改器",
+      "可靠中文名": "搜魔人：英雄联盟传奇™",
+      "目标文件夹名称": "[The Cheat Script]《搜魔人：英雄联盟传奇TM》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "3387",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "The Nameless Slay Dragon",
+      "当前文件夹名称": "[The Cheat Script]《The Nameless Slay Dragon》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3396",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "The RPG",
+      "当前文件夹名称": "[The Cheat Script]《这就是RPG》修改器",
+      "可靠中文名": "这就是RPG",
+      "目标文件夹名称": "[The Cheat Script]《这就是RPG》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "3398",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "The Rogue Prince of Persia",
+      "当前文件夹名称": "[The Cheat Script]《波斯王子：Rogue》修改器",
+      "可靠中文名": "波斯王子：Rogue",
+      "目标文件夹名称": "[The Cheat Script]《波斯王子：Rogue》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "3408",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "The World of Kungfu: Dragon and Eagle",
+      "当前文件夹名称": "[The Cheat Script]《The World of Kungfu_ Dragon and Eagle》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3418",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "This Is The Police 2",
+      "当前文件夹名称": "[The Cheat Script]《This Is The Police 2》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3420",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "This is the Police",
+      "当前文件夹名称": "[The Cheat Script]《This is the Police》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3421",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Three Kingdom The Journey",
+      "当前文件夹名称": "[The Cheat Script]《Three Kingdom The Journey》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3425",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Thriving City Song",
+      "当前文件夹名称": "[The Cheat Script]《Thriving City Song》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3439",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "To The Core",
+      "当前文件夹名称": "[The Cheat Script]《To The Core》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3447",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Touhou Genso Wanderer -FORESIGHT-",
+      "当前文件夹名称": "[The Cheat Script]《不可思议的幻想乡 -FORESIGHT-》修改器",
+      "可靠中文名": "不可思议的幻想乡 -FORESIGHT-",
+      "目标文件夹名称": "[The Cheat Script]《不可思议的幻想乡 -FORESIGHT-》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "3450",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Touhou Lost Branch of Legend",
+      "当前文件夹名称": "[The Cheat Script]《东方光耀夜 ~ Lost Branch of Legend》修改器",
+      "可靠中文名": "东方光耀夜 ~ Lost Branch of Legend",
+      "目标文件夹名称": "[The Cheat Script]《东方光耀夜 ~ Lost Branch of Legend》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "3452",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Touhou Makuka Sai Fantastic Danmaku Festival Part III",
+      "当前文件夹名称": "[The Cheat Script]《Touhou Makuka Sai Fantastic Danmaku Festival Part III》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3456",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Touhou New World",
+      "当前文件夹名称": "[The Cheat Script]《东方New World》修改器",
+      "可靠中文名": "东方New World",
+      "目标文件夹名称": "[The Cheat Script]《东方New World》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "3459",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Tower Dominion",
+      "当前文件夹名称": "[The Cheat Script]《Tower Dominion》修改器",
+      "原因": "映射值不含中文",
+      "映射值": "Tower Dominion"
+    },
+    {
+      "序号": "3461",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Tower Hunter Erza's Trial",
+      "当前文件夹名称": "[The Cheat Script]《Tower Hunter Erza's Trial》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3463",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Tower of Babel Survivors of Chaos",
+      "当前文件夹名称": "[The Cheat Script]《Tower of Babel Survivors of Chaos》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3464",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Tower of Kalemonvo",
+      "当前文件夹名称": "[The Cheat Script]《卡莱蒙沃之塔 Tower of Kalemonvo》修改器",
+      "可靠中文名": "卡莱蒙沃之塔 Tower of Kalemonvo",
+      "目标文件夹名称": "[The Cheat Script]《卡莱蒙沃之塔 Tower of Kalemonvo》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "3466",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Tower of Time Final Edition",
+      "当前文件夹名称": "[The Cheat Script]《Tower of Time Final Edition》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3474",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Transports",
+      "当前文件夹名称": "[The Cheat Script]《Transports》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3480",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Triangle Strategy",
+      "当前文件夹名称": "[The Cheat Script]《Triangle Strategy》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3484",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Trine 5 A Clockwork Conspiracy",
+      "当前文件夹名称": "[The Cheat Script]《Trine 5 A Clockwork Conspiracy》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3501",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Ultra Savage",
+      "当前文件夹名称": "[The Cheat Script]《Ultra Savage》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3517",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Valkyrie Elysium",
+      "当前文件夹名称": "[The Cheat Script]《Valkyrie Elysium》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3518",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Valkyrie Squad Siege Breakers",
+      "当前文件夹名称": "[The Cheat Script]《Valkyrie Squad Siege Breakers》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3520",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Vampire Crawlers The Turbo Wildcard",
+      "当前文件夹名称": "[The Cheat Script]《Vampire Crawlers The Turbo Wildcard》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3526",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Vending Machine Co",
+      "当前文件夹名称": "[The Cheat Script]《Vending Machine Co》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3532",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Vogue the Explorer",
+      "当前文件夹名称": "[The Cheat Script]《Vogue the Explorer》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3535",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Voidigo",
+      "当前文件夹名称": "[The Cheat Script]《Voidigo》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3539",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Volzerk Monsters and Lands Unknown",
+      "当前文件夹名称": "[The Cheat Script]《Volzerk Monsters and Lands Unknown》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3543",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "WARRIORS Abyss",
+      "当前文件夹名称": "[The Cheat Script]《WARRIORS Abyss》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3552",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "War Heroes: Invasion",
+      "当前文件夹名称": "[The Cheat Script]《War Heroes_ Invasion》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3554",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "WarGroove",
+      "当前文件夹名称": "[The Cheat Script]《WarGroove》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3557",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Warhammer 40,000 Shootas Blood & Teef",
+      "当前文件夹名称": "[The Cheat Script]《战锤40K_射手座,血与手镯》修改器",
+      "可靠中文名": "战锤40K:射手座,血与手镯",
+      "目标文件夹名称": "[The Cheat Script]《战锤40K_射手座,血与手镯》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "3558",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Warhammer 40K Boltgun",
+      "当前文件夹名称": "[The Cheat Script]《战锤40K 爆弹枪》修改器",
+      "可靠中文名": "战锤40K 爆弹枪",
+      "目标文件夹名称": "[The Cheat Script]《战锤40K 爆弹枪》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "3559",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Warhammer 40K Rogue Trader",
+      "当前文件夹名称": "[The Cheat Script]《战锤40K：行商浪人》修改器",
+      "可靠中文名": "战锤40K：行商浪人",
+      "目标文件夹名称": "[The Cheat Script]《战锤40K：行商浪人》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "3561",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Warm Snow The End of Karma",
+      "当前文件夹名称": "[The Cheat Script]《暖雪 Warm Snow - 终业》修改器",
+      "可靠中文名": "暖雪 Warm Snow - 终业",
+      "目标文件夹名称": "[The Cheat Script]《暖雪 Warm Snow - 终业》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "3576",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Weird RPG 2",
+      "当前文件夹名称": "[The Cheat Script]《奇怪的RPG 2》修改器",
+      "可靠中文名": "奇怪的RPG 2",
+      "目标文件夹名称": "[The Cheat Script]《奇怪的RPG 2》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "3586",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Wild Woods",
+      "当前文件夹名称": "[The Cheat Script]《Wild Woods》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3598",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "WitchSpring R",
+      "当前文件夹名称": "[The Cheat Script]《魔女之泉R》修改器",
+      "可靠中文名": "魔女之泉R",
+      "目标文件夹名称": "[The Cheat Script]《魔女之泉R》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 2,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "3603",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Wo Long Fallen Dynasty",
+      "当前文件夹名称": "[The Cheat Script]《Wo Long Fallen Dynasty》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3604",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "WolfQuest Anniversary Edition",
+      "当前文件夹名称": "[The Cheat Script]《WolfQuest Anniversary Edition》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3608",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Wrack Exoverse",
+      "当前文件夹名称": "[The Cheat Script]《Wrack Exoverse》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3612",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "X Invader",
+      "当前文件夹名称": "[The Cheat Script]《X 入侵者》修改器",
+      "可靠中文名": "X 入侵者",
+      "目标文件夹名称": "[The Cheat Script]《X 入侵者》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "3613",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "X-Morph: Defense",
+      "当前文件夹名称": "[The Cheat Script]《X变体：防御》修改器",
+      "可靠中文名": "X变体：防御",
+      "目标文件夹名称": "[The Cheat Script]《X变体：防御》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 2,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "3619",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "YOU - The Untold Stories",
+      "当前文件夹名称": "[The Cheat Script]《YOU - The Untold Stories》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3623",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Yakuza 6 The Song of Life",
+      "当前文件夹名称": "[The Cheat Script]《Yakuza 6 The Song of Life》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3628",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Yasha Legends of the Demon Blade",
+      "当前文件夹名称": "[The Cheat Script]《Yasha Legends of the Demon Blade》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3634",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Yog-Sothoth's Yard",
+      "当前文件夹名称": "[The Cheat Script]《Yog-Sothoth's Yard》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3636",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Youtubers Life OMG!",
+      "当前文件夹名称": "[The Cheat Script]《油管 up 主的幸福生活 OMG 版》修改器",
+      "可靠中文名": "油管 up 主的幸福生活 OMG 版",
+      "目标文件夹名称": "[The Cheat Script]《油管 up 主的幸福生活 OMG 版》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "3637",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Ys Memories of Celceta",
+      "当前文件夹名称": "[The Cheat Script]《Ys Memories of Celceta》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3639",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Yu-Gi-Oh! Legacy of the Duelist Link Evolution",
+      "当前文件夹名称": "[The Cheat Script]《Yu-Gi-Oh! Legacy of the Duelist Link Evolution》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3640",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Zed Zone",
+      "当前文件夹名称": "[The Cheat Script]《Zed Zone》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3642",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Zero Sievert",
+      "当前文件夹名称": "[The Cheat Script]《Zero Sievert》修改器",
+      "原因": "translations.json 无精确中文映射"
+    },
+    {
+      "序号": "3645",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "Zombieville USA 3D",
+      "当前文件夹名称": "[The Cheat Script]《美国僵尸镇 3D》修改器",
+      "可靠中文名": "美国僵尸镇 3D",
+      "目标文件夹名称": "[The Cheat Script]《美国僵尸镇 3D》修改器",
+      "标题类型": "中英混合",
+      "索引内同英文名记录数": 1,
+      "目标已存在于当前集合": false,
+      "原因": "可靠映射与当前文件夹名称相同，无需修改"
+    },
+    {
+      "序号": "3650",
+      "来源": "the_cheat_script",
+      "游戏英文名称": "theHunter Call of the Wild",
+      "当前文件夹名称": "[The Cheat Script]《theHunter Call of the Wild》修改器",
+      "原因": "translations.json 无精确中文映射"
+    }
+  ],
+  "translation_conflicts": {
+    "Assassin's Creed III Remastered": [
+      "刺客信条3：重制版",
+      "刺客信条3：高清重制版"
+    ],
+    "CloverPit": [
+      "CloverPit",
+      "四叶草深渊"
+    ],
+    "Megabonk": [
+      "梅加邦克",
+      "超级猛击"
+    ]
+  }
+}

@@ -31,7 +31,7 @@ DB_DIR = Path(r"C:\Users\17242\AppData\Roaming\GCM Settings\db")
 # 用脚本文件位置定位项目根目录，避免依赖运行时 cwd
 SCRIPT_DIR = Path(__file__).resolve().parent
 SNAPSHOT_DIR = SCRIPT_DIR / "工作流数据" / "索引快照"
-DEFAULT_LIBRARY_DIR = SCRIPT_DIR / "修改器库"
+DEFAULT_LIBRARY_DIR = Path(r"E:\修改器库-Game Cheats Manager\修改器库")
 DEFAULT_RESULT_PATH = SCRIPT_DIR / "工作流数据" / "GCM全量结果.jsonl"
 DEFAULT_REPORT_PATH = SCRIPT_DIR / "下载进度记录.md"
 

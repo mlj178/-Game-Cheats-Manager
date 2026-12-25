@@ -15,7 +15,7 @@ param(
         "d:\codex_env\修改器库-Game Cheats Manager\Q群1092247875.jpg",
         "d:\codex_env\修改器库-Game Cheats Manager\3000+大量修改器免费下载.txt"
     ),
-    [string]$Target = "d:\codex_env\修改器库-Game Cheats Manager\修改器库代码+记录+资源\修改器库",
+    [string]$Target = "E:\修改器库-Game Cheats Manager\修改器库",
     [int]$MaxJobs = 4
 )
 
